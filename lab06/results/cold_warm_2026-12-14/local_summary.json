@@ -1,0 +1,20 @@
+{
+  "cold-first": {
+    "n": 3,
+    "correct": 3,
+    "latency_median_s": 5.222348800001782,
+    "latency_min_s": 5.041085299999395,
+    "latency_max_s": 5.3945037000012235,
+    "ttft_median_s": 4.704575299998396,
+    "startup_median_s": 3.1242851999995764,
+    "process_to_first_answer_median_s": 8.346634000001359
+  },
+  "warm": {
+    "n": 6,
+    "correct": 6,
+    "latency_median_s": 5.160331650000444,
+    "latency_min_s": 5.055078299999877,
+    "latency_max_s": 5.235896600002889,
+    "ttft_median_s": 4.6470114500043564
+  }
+}
