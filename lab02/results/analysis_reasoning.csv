@@ -1,0 +1,4 @@
+﻿reasoning_effort,latency_mean,reasoning_tokens,completion_tokens,has_fgd
+high,67.6,1491.0,1998.3,3
+low,60.1,1268.7,1803.7,3
+none,19.9,0.0,566.0,3

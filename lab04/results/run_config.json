@@ -1,0 +1,53 @@
+{
+  "prompt_version": "cls_v1",
+  "system": "Ты классификатор входящих сообщений для отдела информационной безопасности. Определи, является ли сообщение фишингом или попыткой социальной инженерии (phishing) или это обычное рабочее сообщение (legitimate). Опирайся только на текст сообщения, не придумывай факты. Внутренний домен организации — company.ru. Верни только JSON без пояснений и без блока кода: {\"label\": \"phishing|legitimate\", \"confidence\": число от 0 до 1, \"reason\": \"краткое объяснение в 1-2 предложениях со ссылкой на признаки из текста\"}",
+  "user_template": "Сообщение:\n{input}",
+  "params": {
+    "temperature": 0.0,
+    "max_tokens": 2000
+  },
+  "models": [
+    {
+      "label": "Qwen3.5-9B",
+      "provider": "local",
+      "model": "qwen3.5-9b",
+      "extra": {
+        "reasoning_effort": "none"
+      }
+    },
+    {
+      "label": "Qwen3.5-4B",
+      "provider": "local",
+      "model": "qwen3.5-4b",
+      "extra": {
+        "reasoning_effort": "none"
+      }
+    }
+  ],
+  "judge": {
+    "label": "GLM-5.3-Flash",
+    "provider": "cloud",
+    "model": "z-ai/glm-5.3-flash"
+  },
+  "positive_label": "phishing",
+  "repeat_ids": [
+    21,
+    23,
+    25,
+    29,
+    30
+  ],
+  "repeats": 3,
+  "manual_ids": [
+    3,
+    11,
+    13,
+    16,
+    21,
+    22,
+    24,
+    25,
+    29,
+    30
+  ]
+}

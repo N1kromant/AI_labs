@@ -1,0 +1,2 @@
+﻿query_id,intent,system,run,status,brand_mentioned,brand_cited,claims_true,claims_false,claims_unknown
+N01,брендовый,Perplexity,1,unavailable,,,,,

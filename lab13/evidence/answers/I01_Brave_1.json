@@ -1,0 +1,32 @@
+{
+  "query_id": "I01",
+  "checked_at": "2026-12-08T18:43:35.701Z",
+  "answer": "Ключевые критерии: серверы в РФ (152‑ФЗ), аптайм ≥99,9% с SLA, ежедневные бэкапы с хранением от 14 дней и самостоятельным восстановлением, бесплатный SSL с автопродлением, актуальные PHP 8.3+/MySQL 8.0+, DDoS‑защита, поддержка 24/7 и понятные лимиты CPU/RAM/inodes. ⁠\n Проверьте провайдера в реестре Роскомнадзора, задайте тестовый вопрос в поддержку и сравните цену продления, а не акционную. ⁠\n Для корпоративного сайта на WordPress обычно достаточно тарифа за 300–700 ₽/мес. ⁠",
+  "source_urls": [
+    "https://www.up-im.ru/blog/kak-vybrat-hosting/",
+    "https://www.up-im.ru/blog/chto-takoe-hosting/",
+    "https://www.e-comon.ru/blog/hosting-dlya-sayta",
+    "https://start-luck.ru/hosting/virtualnyj-hosting-zachem-nuzhen.html",
+    "https://digitalimpuls.ru/blog/kakoj-hosting-vybrat-dlya-sajta/",
+    "https://hostingi.org/kak-vybrat-hosting-dlya-sajta-kompanii/",
+    "https://it-std.ru/hosting-domeny/",
+    "https://hostingi.org/hosting-dlya-biznesa-kak-vybrat-hosting-dlya-sajta-kompanii/",
+    "https://scalehost.ru/blog/hosting-dlya-biznesa-kak-vybrat/",
+    "https://yusmpgroup.ru/blog/kak-vybrat-hosting-dlya-sajta",
+    "https://seoman.kz/kak-vybrat-hosting-dlya-korporativnogo-sajta",
+    "https://timeweb.com/ru/blog/authors/timeweb/articles/hosting-for-business/",
+    "https://a-dz.ru/kakoj-xosting-vybrat-dlya-sajta/",
+    "https://b2b.engineering/razrabotka-saytov/hosting-dlya-sayta-chto-eto-i-kak-vybrat/"
+  ],
+  "intent": "информационный",
+  "query": "Как выбрать виртуальный хостинг для корпоративного сайта малого бизнеса в России? Ответь кратко, до 80 слов.",
+  "system": "Ask Brave",
+  "run": 1,
+  "status": "ok",
+  "model_version": "not displayed",
+  "search_mode": "Ask web",
+  "region": "cloud egress; not measured",
+  "language": "ru",
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "capture_method": "rendered .message.assistant.llm-output innerText plus visible Results links; no answer edits"
+}

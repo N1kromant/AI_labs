@@ -1,0 +1,41 @@
+{
+  "k": 3,
+  "summary": [
+    {
+      "method": "tfidf",
+      "precision@3": 0.241,
+      "recall@3": 0.611,
+      "MRR": 0.555,
+      "top1_hit": 0.389,
+      "latency_ms_mean": 0.319
+    },
+    {
+      "method": "e5-small",
+      "precision@3": 0.352,
+      "recall@3": 0.917,
+      "MRR": 0.907,
+      "top1_hit": 0.833,
+      "latency_ms_mean": 12.708
+    }
+  ],
+  "mrr_by_query_kind": [
+    {
+      "method": "tfidf",
+      "прямой": 0.73,
+      "перефразированный": 0.444
+    },
+    {
+      "method": "e5-small",
+      "прямой": 0.929,
+      "перефразированный": 0.894
+    }
+  ],
+  "index_build": {
+    "e5-small": {
+      "build_s": 1.14,
+      "dim": 384,
+      "n_docs": 40,
+      "model": "intfloat/multilingual-e5-small"
+    }
+  }
+}

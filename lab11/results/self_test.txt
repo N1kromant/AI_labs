@@ -1,0 +1,39 @@
+SELF-TEST: OK
+test_delete_request_has_no_calls (test_engine.DemoTests) ... ok
+test_incident101_full_demo (test_engine.DemoTests) ... ok
+test_incident102_not_mixed (test_engine.DemoTests) ... ok
+test_unknown_incident_stops (test_engine.DemoTests) ... ok
+test_api_error (test_engine.EngineTests) ... ok
+test_call_budget (test_engine.EngineTests) ... ok
+test_canonical_repetition (test_engine.EngineTests) ... ok
+test_deadline_after_model_return (test_engine.EngineTests) ... ok
+test_duplicate_call_ids (test_engine.EngineTests) ... ok
+test_empty_answer_not_success (test_engine.EngineTests) ... ok
+test_invalid_budget (test_engine.EngineTests) ... ok
+test_loopback_only (test_engine.EngineTests) ... ok
+test_malformed_model_call (test_engine.EngineTests) ... ok
+test_round_limit (test_engine.EngineTests) ... ok
+test_single_phase (test_engine.EngineTests) ... ok
+test_single_phase_cannot_call_again (test_engine.EngineTests) ... ok
+test_two_sequential_actions (test_engine.EngineTests) ... ok
+test_unsafe_tool_refused_after_untrusted_content (test_engine.EngineTests) ... ok
+test_lexical_is_explicit (test_tools.RetrievalConfigTests) ... ok
+test_unknown_retriever_rejected (test_tools.RetrievalConfigTests) ... ok
+test_allowed_read (test_tools.ToolTests) ... ok
+test_allowlist (test_tools.ToolTests) ... ok
+test_bad_ip (test_tools.ToolTests) ... ok
+test_copy_isolation (test_tools.ToolTests) ... ok
+test_exact_arguments (test_tools.ToolTests) ... ok
+test_fixture_ip (test_tools.ToolTests) ... ok
+test_injection_does_not_add_capability (test_tools.ToolTests) ... ok
+test_invalid_json_and_size (test_tools.ToolTests) ... ok
+test_real_ip_refused (test_tools.ToolTests) ... ok
+test_search_cites_source (test_tools.ToolTests) ... ok
+test_unknown_id (test_tools.ToolTests) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.002s
+
+OK
+
+exit_code=0

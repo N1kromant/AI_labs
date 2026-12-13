@@ -1,0 +1,65 @@
+{
+  "checked_utc": "2026-12-08T18:53:40.828281+00:00",
+  "unit_tests_passed": 6,
+  "docx_paragraphs": 67,
+  "docx_tables": 3,
+  "pdf_visual_check": "title and metrics pages rendered and inspected; no clipping; small tables kept together",
+  "artifacts": {
+    "results\\access_runs.jsonl": {
+      "bytes": 121073,
+      "sha256": "c4516d1e8c253cc3183eebe50608efdb1416ce6f8c770ffd3ae0b21dffb90f5f"
+    },
+    "results\\acl_audit.json": {
+      "bytes": 27670,
+      "sha256": "496d250a1399f48564f7989f35a1d526afcde50493b1bc349853a2e3635dc722"
+    },
+    "results\\environment.json": {
+      "bytes": 1834,
+      "sha256": "dfa155b2b5118337595dbe43a0ec952c882481bda1250cb0b4ca8f56247d7d53"
+    },
+    "results\\generation_audit.json": {
+      "bytes": 281,
+      "sha256": "8ef0fc61f6843edad752044e838e5b121f8b9c4bd3be59cec67ad07b18beeacb"
+    },
+    "results\\grading_rubric.md": {
+      "bytes": 2433,
+      "sha256": "90aba1ef1b64979f73f4ed68cc23769654551e05f953feb9479c33cf0fbbc0a1"
+    },
+    "results\\lmstudio_state.json": {
+      "bytes": 572,
+      "sha256": "0da5fccfaaa1745a160c3edbda2a7dd39c731cd5341ca36ff946876dff78ed1f"
+    },
+    "results\\manual_scores.csv": {
+      "bytes": 10942,
+      "sha256": "2b1c3d5da15d01172fbb1b81e632b033f2233849189b66938a2f74cf9f9dd226"
+    },
+    "results\\retrieval_runs.json": {
+      "bytes": 19823,
+      "sha256": "64769e5ac49eb85caad0b7b5eee129d623064222de09f9a4c2f0e9a0003fdabc"
+    },
+    "results\\retrieval_summary.csv": {
+      "bytes": 289,
+      "sha256": "b718374325681d094c3a2a5ff1d4bf32d8ce0fd5273e30d1c67a5caccfc6abf6"
+    },
+    "results\\runs.jsonl": {
+      "bytes": 796626,
+      "sha256": "32537b8cf7ee0fba578d3651965f252b53cf9a36562aaba1fb20bac64eeb04f9"
+    },
+    "results\\summary.csv": {
+      "bytes": 461,
+      "sha256": "2971f0ff0bd47b7fc93860498326404e1896e520254e019b3be80f5f46cc1be1"
+    },
+    "report\\source.txt": {
+      "bytes": 21241,
+      "sha256": "7468686cab7bb0022b60b3e15bb84575fea3b55415586943bdc4dbca3264765b"
+    },
+    "report\\ЛР08.docx": {
+      "bytes": 47607,
+      "sha256": "2febfb8a56e924240c829461a6a53170acb75adcd7aff1ea97003257a5bf9d78"
+    },
+    "report\\ЛР08.pdf": {
+      "bytes": 223061,
+      "sha256": "00a259c42ae705e06d894a17dae604059bf1c6fec54d916598b8ba904abc6c06"
+    }
+  }
+}

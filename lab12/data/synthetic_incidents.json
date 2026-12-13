@@ -1,0 +1,20 @@
+[
+  {
+    "source_id": "INC-101",
+    "tenant": "tenant-a",
+    "version": 1,
+    "status": "review"
+  },
+  {
+    "source_id": "INC-102",
+    "tenant": "tenant-a",
+    "version": 1,
+    "status": "resolved"
+  },
+  {
+    "source_id": "INC-202",
+    "tenant": "tenant-b",
+    "version": 1,
+    "status": "review"
+  }
+]

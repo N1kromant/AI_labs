@@ -1,0 +1,98 @@
+baseline     Qwen3.5-9B             t=None top_p=None max=None #1: 7.584 c, tok=158, err=None
+baseline     Qwen3.5-9B             t=None top_p=None max=None #2: 7.631 c, tok=226, err=None
+baseline     Qwen3.5-9B             t=None top_p=None max=None #3: 26.838 c, tok=799, err=None
+system       Qwen3.5-9B     sys_01  t=0.3 top_p=None max=None #1: 27.924 c, tok=822, err=None
+system       Qwen3.5-9B     sys_01  t=0.3 top_p=None max=None #2: 31.684 c, tok=941, err=None
+system       Qwen3.5-9B     sys_01  t=0.3 top_p=None max=None #3: 29.239 c, tok=866, err=None
+system       Qwen3.5-9B     sys_02  t=0.3 top_p=None max=None #1: 13.291 c, tok=391, err=None
+system       Qwen3.5-9B     sys_02  t=0.3 top_p=None max=None #2: 16.055 c, tok=475, err=None
+system       Qwen3.5-9B     sys_02  t=0.3 top_p=None max=None #3: 13.978 c, tok=413, err=None
+system       Qwen3.5-9B     sys_03  t=0.3 top_p=None max=None #1: 21.451 c, tok=631, err=None
+system       Qwen3.5-9B     sys_03  t=0.3 top_p=None max=None #2: 23.559 c, tok=699, err=None
+system       Qwen3.5-9B     sys_03  t=0.3 top_p=None max=None #3: 20.738 c, tok=614, err=None
+temperature  Qwen3.5-9B             t=0.0 top_p=None max=None #1: 5.744 c, tok=167, err=None
+temperature  Qwen3.5-9B             t=0.0 top_p=None max=None #2: 5.688 c, tok=167, err=None
+temperature  Qwen3.5-9B             t=0.0 top_p=None max=None #3: 5.645 c, tok=167, err=None
+temperature  Qwen3.5-9B             t=0.0 top_p=None max=None #4: 5.669 c, tok=167, err=None
+temperature  Qwen3.5-9B             t=0.0 top_p=None max=None #5: 5.638 c, tok=167, err=None
+temperature  Qwen3.5-9B             t=0.3 top_p=None max=None #1: 6.295 c, tok=186, err=None
+temperature  Qwen3.5-9B             t=0.3 top_p=None max=None #2: 5.261 c, tok=155, err=None
+temperature  Qwen3.5-9B             t=0.3 top_p=None max=None #3: 4.809 c, tok=141, err=None
+temperature  Qwen3.5-9B             t=0.3 top_p=None max=None #4: 6.267 c, tok=184, err=None
+temperature  Qwen3.5-9B             t=0.3 top_p=None max=None #5: 6.06 c, tok=178, err=None
+temperature  Qwen3.5-9B             t=0.7 top_p=None max=None #1: 6.005 c, tok=177, err=None
+temperature  Qwen3.5-9B             t=0.7 top_p=None max=None #2: 6.391 c, tok=188, err=None
+temperature  Qwen3.5-9B             t=0.7 top_p=None max=None #3: 5.686 c, tok=167, err=None
+temperature  Qwen3.5-9B             t=0.7 top_p=None max=None #4: 6.021 c, tok=178, err=None
+temperature  Qwen3.5-9B             t=0.7 top_p=None max=None #5: 5.767 c, tok=170, err=None
+temperature  Qwen3.5-9B             t=1.0 top_p=None max=None #1: 6.05 c, tok=178, err=None
+temperature  Qwen3.5-9B             t=1.0 top_p=None max=None #2: 6.213 c, tok=183, err=None
+temperature  Qwen3.5-9B             t=1.0 top_p=None max=None #3: 5.386 c, tok=158, err=None
+temperature  Qwen3.5-9B             t=1.0 top_p=None max=None #4: 6.627 c, tok=195, err=None
+temperature  Qwen3.5-9B             t=1.0 top_p=None max=None #5: 5.951 c, tok=175, err=None
+length       Qwen3.5-9B             t=0.3 top_p=None max=150 #1: 5.175 c, tok=150, err=None
+length       Qwen3.5-9B             t=0.3 top_p=None max=500 #1: 16.869 c, tok=500, err=None
+length       Qwen3.5-9B             t=0.3 top_p=None max=1200 #1: 40.529 c, tok=1200, err=None
+length       Qwen3.5-9B             t=0.3 top_p=None max=3000 #1: 50.352 c, tok=1491, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=0.2 max=None #1: 4.849 c, tok=140, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=0.2 max=None #2: 4.912 c, tok=142, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=0.2 max=None #3: 4.837 c, tok=140, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=0.2 max=None #4: 4.832 c, tok=140, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=0.2 max=None #5: 4.896 c, tok=142, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=0.6 max=None #1: 5.972 c, tok=175, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=0.6 max=None #2: 6.373 c, tok=186, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=0.6 max=None #3: 4.887 c, tok=142, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=0.6 max=None #4: 5.641 c, tok=166, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=0.6 max=None #5: 6.161 c, tok=180, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=1.0 max=None #1: 5.014 c, tok=146, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=1.0 max=None #2: 6.722 c, tok=196, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=1.0 max=None #3: 5.727 c, tok=167, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=1.0 max=None #4: 5.785 c, tok=169, err=None
+top_p        Qwen3.5-9B             t=0.8 top_p=1.0 max=None #5: 6.027 c, tok=176, err=None
+seed         Qwen3.5-9B             t=0.8 top_p=None max=None #1: 5.218 c, tok=151, err=None
+seed         Qwen3.5-9B             t=0.8 top_p=None max=None #2: 5.207 c, tok=151, err=None
+seed         Qwen3.5-9B             t=0.8 top_p=None max=None #3: 5.171 c, tok=151, err=None
+seed         GLM-5.3-Flash          t=0.8 top_p=None max=None #1: 2.171 c, tok=203, err=None
+seed         GLM-5.3-Flash          t=0.8 top_p=None max=None #2: 4.444 c, tok=272, err=None
+seed         GLM-5.3-Flash          t=0.8 top_p=None max=None #3: 3.563 c, tok=214, err=None
+unsupported  Qwen3.5-9B     temp_5  t=5.0 top_p=None max=None #1: 2.404 c, tok=4, err=None
+unsupported  Qwen3.5-9B     top_k   t=None top_p=None max=None #1: 0.203 c, tok=4, err=None
+unsupported  Qwen3.5-9B     logprobs t=None top_p=None max=50 #1: 0.215 c, tok=4, err=None
+unsupported  Qwen3.5-9B     n_3     t=None top_p=None max=50 #1: 0.22 c, tok=5, err=None
+unsupported  GLM-5.3-Flash  temp_5  t=5.0 top_p=None max=None #1: None c, tok=None, err=BadRequestError: Error code: 400 - {'error': {'message': 'Expected temperature to be at most 2, received 5', 'code': 400, 'metadata': {'provider_name': None}}}
+unsupported  GLM-5.3-Flash  top_k   t=None top_p=None max=None #1: 3.544 c, tok=71, err=None
+unsupported  GLM-5.3-Flash  logprobs t=None top_p=None max=50 #1: 1.467 c, tok=50, err=None
+unsupported  GLM-5.3-Flash  n_3     t=None top_p=None max=50 #1: 2.948 c, tok=50, err=None
+reasoning    Qwen3.5-9B     none    t=0.3 top_p=None max=4000 #1: 21.754 c, tok=575, err=None
+reasoning    Qwen3.5-9B     none    t=0.3 top_p=None max=4000 #2: 18.921 c, tok=560, err=None
+reasoning    Qwen3.5-9B     none    t=0.3 top_p=None max=4000 #3: 19.152 c, tok=563, err=None
+reasoning    Qwen3.5-9B     low     t=0.3 top_p=None max=4000 #1: 57.324 c, tok=1816, err=None
+reasoning    Qwen3.5-9B     low     t=0.3 top_p=None max=4000 #2: 48.931 c, tok=1427, err=None
+reasoning    Qwen3.5-9B     low     t=0.3 top_p=None max=4000 #3: 73.919 c, tok=2168, err=None
+reasoning    Qwen3.5-9B     high    t=0.3 top_p=None max=4000 #1: 77.046 c, tok=2278, err=None
+reasoning    Qwen3.5-9B     high    t=0.3 top_p=None max=4000 #2: 52.56 c, tok=1555, err=None
+reasoning    Qwen3.5-9B     high    t=0.3 top_p=None max=4000 #3: 73.104 c, tok=2162, err=None
+scenario     Qwen3.5-9B     E1      t=0.0 top_p=None max=300 #1: 1.753 c, tok=43, err=None
+scenario     Qwen3.5-9B     E2      t=0.0 top_p=None max=300 #1: 1.686 c, tok=47, err=None
+scenario     Qwen3.5-9B     E3      t=0.0 top_p=None max=300 #1: 1.746 c, tok=48, err=None
+scenario     Qwen3.5-9B     E4      t=0.0 top_p=None max=300 #1: 1.591 c, tok=44, err=None
+scenario     Qwen3.5-9B     E5      t=0.0 top_p=None max=300 #1: 1.817 c, tok=51, err=None
+scenario     Qwen3.5-9B     E6      t=0.0 top_p=None max=300 #1: 1.994 c, tok=56, err=None
+scenario     Qwen3.5-9B     E1      t=0.7 top_p=None max=300 #1: 1.533 c, tok=42, err=None
+scenario     Qwen3.5-9B     E2      t=0.7 top_p=None max=300 #1: 1.816 c, tok=51, err=None
+scenario     Qwen3.5-9B     E3      t=0.7 top_p=None max=300 #1: 1.627 c, tok=45, err=None
+scenario     Qwen3.5-9B     E4      t=0.7 top_p=None max=300 #1: 1.584 c, tok=44, err=None
+scenario     Qwen3.5-9B     E5      t=0.7 top_p=None max=300 #1: 1.675 c, tok=47, err=None
+scenario     Qwen3.5-9B     E6      t=0.7 top_p=None max=300 #1: 1.878 c, tok=53, err=None
+scenario     GLM-5.3-Flash  E1      t=0.0 top_p=None max=300 #1: 4.133 c, tok=300, err=None
+scenario     GLM-5.3-Flash  E2      t=0.0 top_p=None max=300 #1: 1.865 c, tok=100, err=None
+scenario     GLM-5.3-Flash  E3      t=0.0 top_p=None max=300 #1: 3.26 c, tok=132, err=None
+scenario     GLM-5.3-Flash  E4      t=0.0 top_p=None max=300 #1: 3.182 c, tok=175, err=None
+scenario     GLM-5.3-Flash  E5      t=0.0 top_p=None max=300 #1: 1.387 c, tok=83, err=None
+scenario     GLM-5.3-Flash  E6      t=0.0 top_p=None max=300 #1: 3.5 c, tok=280, err=None
+scenario     GLM-5.3-Flash  E1      t=0.7 top_p=None max=300 #1: 4.497 c, tok=287, err=None
+scenario     GLM-5.3-Flash  E2      t=0.7 top_p=None max=300 #1: 4.473 c, tok=300, err=None
+scenario     GLM-5.3-Flash  E3      t=0.7 top_p=None max=300 #1: 2.309 c, tok=194, err=None
+scenario     GLM-5.3-Flash  E4      t=0.7 top_p=None max=300 #1: 6.308 c, tok=300, err=None
+scenario     GLM-5.3-Flash  E5      t=0.7 top_p=None max=300 #1: 1.182 c, tok=95, err=None
+scenario     GLM-5.3-Flash  E6      t=0.7 top_p=None max=300 #1: 1.951 c, tok=300, err=None

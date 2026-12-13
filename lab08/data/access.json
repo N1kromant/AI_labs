@@ -1,0 +1,17 @@
+{
+  "documents": {
+    "01_secret_leak_response.md": "all",
+    "02_cicd_standard.md": "dev",
+    "03_logging_policy.md": "security",
+    "04_test_data.md": "all",
+    "05_release_process.md": "dev",
+    "06_remote_access.md": "all",
+    "07_vulnerability_management.md": "dev",
+    "08_pentest_bugbounty.md": "security"
+  },
+  "roles": {
+    "employee": ["all"],
+    "developer": ["all", "dev"],
+    "security": ["all", "dev", "security"]
+  }
+}

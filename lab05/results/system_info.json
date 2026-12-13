@@ -1,0 +1,50 @@
+{
+  "system": {
+    "os": "Windows 10 (10.0.26200)",
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+    "cores": 10,
+    "threads": 16,
+    "ram_gb": 31.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_gb": 8.0,
+    "gpu_driver": "566.07",
+    "disk_free_gb": 43.9,
+    "python": "3.10.11"
+  },
+  "lms_version": "Contribute: https://github.com/lmstudio-ai/lms",
+  "models": [
+    {
+      "id": "qwen3.5-9b",
+      "type": "llm",
+      "arch": "qwen35",
+      "quantization": "Q4_K_M",
+      "max_context_length": 262144,
+      "state": "loaded"
+    },
+    {
+      "id": "qwen3.5-4b",
+      "type": "llm",
+      "arch": "qwen35",
+      "quantization": "Q4_K_M",
+      "max_context_length": 262144,
+      "state": "not-loaded"
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "type": "vlm",
+      "arch": "qwen35",
+      "quantization": "Q6_K",
+      "max_context_length": 262144,
+      "state": "not-loaded"
+    },
+    {
+      "id": "text-embedding-nomic-embed-text-v1.5",
+      "type": "embeddings",
+      "arch": "nomic-bert",
+      "quantization": "Q4_K_M",
+      "max_context_length": 2048,
+      "state": "not-loaded"
+    }
+  ],
+  "lms_ls": "\nYou have 4 models, taking up 31.78 GB of disk space.\n\nLLM                             PARAMS    ARCH      SIZE        DEVICE            \nqwen/qwen3.8-27b (1 variant)    27B       qwen35    23.36 GB    Local             \nqwen3.5-4b                      4B        qwen35    2.71 GB     Local             \nqwen3.5-9b                      9B        qwen35    5.63 GB     Local     ✓ LOADED\n\nEMBEDDING                               PARAMS    ARCH          SIZE        DEVICE    \ntext-embedding-nomic-embed-text-v1.5              Nomic BERT    84.11 MB    Local     \n\n"
+}

@@ -1,0 +1,5 @@
+Для малого бизнеса в России предлагают виртуальный хостинг такие провайдеры, как **Timeweb** (от ~316 ₽/мес), **Beget** (от 420–790 ₽/мес) и **REG.RU** (от 199 ₽/мес). Эти компании предлагают тарифы для визиток и небольших сайтов.
+
+Источники:
+*   Timeweb, Beget, REG.RU — [3](https://www.up-im.ru/blog/kak-vybrat-hosting/)
+*   Timeweb, Beget, SpaceWeb — [5](https://vakas.ru/articles/rejting-hostingov-rossii/)

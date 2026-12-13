@@ -1,0 +1,20 @@
+{
+  "corpus": {
+    "n_vectors": 40,
+    "dim": 384,
+    "top3_identical_queries": "18/18",
+    "numpy_ms": 0.0036,
+    "faiss_flat_ms": 0.0043
+  },
+  "synthetic_10k": {
+    "n_vectors": 10000,
+    "dim": 384,
+    "n_queries": 50,
+    "numpy_exact_ms_per_query": 0.295,
+    "faiss_flat_ms_per_query": 0.354,
+    "faiss_hnsw_ms_per_query": 0.114,
+    "hnsw_build_s": 0.86,
+    "hnsw_recall@10_vs_exact": 0.622,
+    "flat_matches_numpy": true
+  }
+}

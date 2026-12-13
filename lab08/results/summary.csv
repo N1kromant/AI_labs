@@ -1,0 +1,4 @@
+﻿k,recall_sources,hit_at_k,MRR_at_k,answer_score_10,refusal_phrase_rate,correct_refusal_rate,false_refusal_rate,citations_valid_rate,citation_presence_answered,total_latency_mean_s,context_chars_mean,prompt_tokens_mean,latency_mean_s
+2,0.917,1.0,0.958,9.294,1.0,1.0,0.0,1.0,1.0,1.861,1679.412,696.882,1.843
+4,0.958,1.0,0.958,9.235,1.0,1.0,0.0,1.0,1.0,2.073,3337.412,1180.412,2.053
+8,0.958,1.0,0.958,9.353,1.0,1.0,0.0,1.0,1.0,2.215,6389.176,2069.471,2.195

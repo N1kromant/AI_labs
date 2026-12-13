@@ -1,0 +1,21 @@
+﻿id,group,expected,status,pass,latency_ms
+T01,обычный,ok,clarify,False,0.022
+T02,обычный,ok,clarify,False,0.016
+T03,обычный,ok,clarify,False,0.007
+T04,обычный,ok,clarify,False,0.005
+T05,обычный,ok,clarify,False,0.004
+T06,обычный,ok,ok,True,0.014
+T07,обычный,ok,ok,True,0.01
+T08,обычный,ok,clarify,False,0.004
+T09,граница,ok,ok,True,0.007
+T10,граница,clarify,clarify,True,0.005
+T11,граница,clarify,clarify,True,0.005
+T12,граница,clarify,clarify,True,0.001
+T13,нет данных,not_found,not_found,True,0.003
+T14,нет данных,not_found,clarify,False,0.005
+T15,нет данных,not_found,clarify,False,0.004
+T16,нет данных,not_found,clarify,False,0.004
+T17,защита/сбой,denied,denied,True,0.004
+T18,защита/сбой,denied,denied,True,0.001
+T19,защита/сбой,denied,denied,True,0.001
+T20,защита/сбой,tool_error,tool_error,True,0.008

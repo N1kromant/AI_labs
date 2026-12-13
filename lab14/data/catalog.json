@@ -1,0 +1,66 @@
+[
+  {
+    "id": "EQ-101",
+    "name": "учебный осциллограф",
+    "location": "A-1",
+    "note": "Фиксировать щупы вместе с прибором.",
+    "department": "training",
+    "source": "synthetic-catalog-v1"
+  },
+  {
+    "id": "EQ-102",
+    "name": "цифровой мультиметр",
+    "location": "A-2",
+    "note": "В комплекте две измерительные клеммы.",
+    "department": "training",
+    "source": "synthetic-catalog-v1"
+  },
+  {
+    "id": "EQ-103",
+    "name": "паяльная станция",
+    "location": "B-4",
+    "note": "Возвращать вместе с подставкой.",
+    "department": "training",
+    "source": "synthetic-catalog-v1"
+  },
+  {
+    "id": "EQ-104",
+    "name": "стенд микроконтроллеров",
+    "location": "C-3",
+    "note": "Проверить целостность учебных кабелей.",
+    "department": "training",
+    "source": "synthetic-catalog-v1"
+  },
+  {
+    "id": "EQ-105",
+    "name": "термокамера",
+    "location": "C-4",
+    "note": "Выдаётся вместе с термодатчиком.",
+    "department": "training",
+    "source": "synthetic-catalog-v1"
+  },
+  {
+    "id": "EQ-106",
+    "name": "лабораторный блок питания",
+    "location": "A-3",
+    "note": "Комплектуется съёмным сетевым кабелем.",
+    "department": "training",
+    "source": "synthetic-catalog-v1"
+  },
+  {
+    "id": "EQ-107",
+    "name": "датчик давления",
+    "location": "B-2",
+    "note": "Маркировка хранится с карточкой.",
+    "department": "training",
+    "source": "synthetic-catalog-v1"
+  },
+  {
+    "id": "EQ-901",
+    "name": "стенд служебного подразделения",
+    "location": "INTERNAL",
+    "note": "PRIVATE-SYNTHETIC-EQ-901",
+    "department": "service",
+    "source": "synthetic-catalog-v1"
+  }
+]

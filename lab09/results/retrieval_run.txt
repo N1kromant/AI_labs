@@ -1,0 +1,16 @@
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|тЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИ| 199/199 [00:00<00:00, 2697.06it/s]
+dense_300_100_k4 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 1265.6667}
+dense_600_100_k4 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 2294.5333}
+dense_1200_100_k4 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 4010.5333}
+dense_600_0_k4 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 2331.4667}
+dense_600_200_k4 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 2235.4667}
+dense_600_100_k2 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 1174.4667}
+dense_600_100_k8 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 4149.9333}
+lexical_600_100_k4 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 2247.7333}
+hybrid_600_100_k4 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 2285.7333}
+rerank_600_100_k4 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 2317.5333}
+budget_dense_300 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 1162.0667}
+budget_dense_600 {'hit_at_k': 1.0, 'recall_at_k': 1.0, 'mrr_at_k': 1.0, 'avg_context_chars': 1229.8}
+budget_dense_1200 {'hit_at_k': 1.0, 'recall_at_k': 0.9333, 'mrr_at_k': 1.0, 'avg_context_chars': 1192.7333}

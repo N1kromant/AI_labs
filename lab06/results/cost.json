@@ -1,0 +1,18 @@
+{
+  "source": "https://openrouter.ai/api/v1/models",
+  "retrieved_at": "2026-12-08T18:33:26.764772+00:00",
+  "model": "z-ai/glm-5.3-flash",
+  "price_input_per_million": 0.105,
+  "price_output_per_million": 0.33999999999999997,
+  "main_requests": 20,
+  "main_input_tokens": 1920,
+  "main_output_tokens": 2240,
+  "main_cost_list_usd": 0.0009632,
+  "main_reported_usd": 0.001074082,
+  "all_requests": 36,
+  "all_reported_usd": 0.001922353,
+  "per_request_usd": 4.816e-05,
+  "per_1000_usd": 0.04816,
+  "per_100000_usd": 4.816,
+  "assumptions": "Same mean token counts, no volume discount, no cache discount in list-price estimate. Reported API cost may include cache discounts. Local API fee=0, energy/hardware/admin not measured."
+}

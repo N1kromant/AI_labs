@@ -1,0 +1,9 @@
+﻿,model,system_id,error,answer,completion_tokens
+57,Qwen3.5-9B,temp_5,,Париж,4.0
+58,Qwen3.5-9B,top_k,,Париж,4.0
+59,Qwen3.5-9B,logprobs,,Париж,4.0
+60,Qwen3.5-9B,n_3,,Париж.,5.0
+61,GLM-5.3-Flash,temp_5,"BadRequestError: Error code: 400 - {'error': {'message': 'Expected temperature to be at most 2, received 5', 'code': 400, 'metadata': {'provider_name': None}}}",,
+62,GLM-5.3-Flash,top_k,,Париж,71.0
+63,GLM-5.3-Flash,logprobs,,,50.0
+64,GLM-5.3-Flash,n_3,,,50.0

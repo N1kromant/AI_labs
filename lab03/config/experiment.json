@@ -1,0 +1,12 @@
+{
+  "model": {
+    "label": "Qwen3.5-9B",
+    "provider": "local",
+    "model": "qwen3.5-9b"
+  },
+  "params": {
+    "temperature": 0.2,
+    "max_tokens": 2000,
+    "reasoning_effort": "none"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "system": "Отвечай точно и по существу, на русском языке. Соблюдай формат, который просит пользователь.",
+  "params": {
+    "temperature": 0.2,
+    "max_tokens": 1500
+  },
+  "max_attempts": 3,
+  "models": [
+    {
+      "label": "Qwen3.5-9B",
+      "provider": "local",
+      "model": "qwen3.5-9b",
+      "extra": {
+        "reasoning_effort": "none"
+      }
+    },
+    {
+      "label": "Qwen3.5-4B",
+      "provider": "local",
+      "model": "qwen3.5-4b",
+      "extra": {
+        "reasoning_effort": "none"
+      }
+    },
+    {
+      "label": "GLM-5.3-Flash",
+      "provider": "cloud",
+      "model": "z-ai/glm-5.3-flash",
+      "extra": {}
+    }
+  ],
+  "stability_prompts": [
+    2,
+    4,
+    10
+  ],
+  "stability_repeats": 5,
+  "note": "У локальных Qwen3.5 рассуждения отключены (reasoning_effort=none), у GLM-5.3-Flash их отключить нельзя: API возвращает 400 'Reasoning is mandatory'."
+}

@@ -1,0 +1,18 @@
+{
+  "complete_record_hash_checks": 25,
+  "unique_prompts": 20,
+  "repeats": 5,
+  "web_evidence_unique": 9,
+  "web_evidence_repeats": 2,
+  "mentions_in_prose_unique": 7,
+  "mentions_unbranded": 3,
+  "mentions_unbranded_with_web_evidence": 3,
+  "unbranded_with_web_evidence": 5,
+  "base_answers_with_observed_reg_ru_url": [
+    "N01",
+    "N03",
+    "N04",
+    "C01",
+    "C04"
+  ]
+}

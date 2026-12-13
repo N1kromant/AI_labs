@@ -1,0 +1,33 @@
+{
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "query_prefix": "query: ",
+  "doc_prefix": "passage: ",
+  "chunking": {
+    "by_section": true
+  },
+  "top_k_values": [
+    2,
+    4,
+    8
+  ],
+  "default_k": 4,
+  "llm": {
+    "provider": "local",
+    "model": "qwen3.5-4b",
+    "params": {
+      "temperature": 0.1,
+      "max_tokens": 800,
+      "reasoning_effort": "none"
+    }
+  },
+  "cloud_llm": {
+    "provider": "cloud",
+    "model": "z-ai/glm-5.3-flash",
+    "params": {
+      "temperature": 0.1,
+      "max_tokens": 3000
+    }
+  },
+  "refusal_phrase": "В предоставленных источниках недостаточно информации",
+  "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+}

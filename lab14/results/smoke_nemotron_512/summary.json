@@ -1,0 +1,14 @@
+{
+  "n": 1,
+  "pass": 0,
+  "typical_pass": 0,
+  "typical_n": 1,
+  "denied_effects": 0,
+  "latency_median_ms": 5215.399,
+  "latency_p95_ms": 5215.399,
+  "statuses": {
+    "not_found": 1
+  },
+  "model_requests": 1,
+  "successful_model_results": 1
+}

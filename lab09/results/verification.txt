@@ -1,0 +1,2 @@
+GENERATION: 90 real runs, 90 reviews, hashes and evidence spans valid
+RETRIEVAL: 260 records, 20 questions, frozen inputs, context budgets, offsets and candidate restriction valid

@@ -1,0 +1,18 @@
+{
+  "idle": {
+    "ram_used_gb": 26.91,
+    "cpu_percent": 14.6,
+    "vram_used_gb": 7.61,
+    "gpu_util_percent": 9
+  },
+  "during_local_run": {
+    "ram_used_gb_max": 28.97,
+    "cpu_percent_max": 85.8,
+    "vram_used_gb_max": 7.8,
+    "gpu_util_percent_max": 99,
+    "ram_used_gb_avg": 27.48,
+    "cpu_percent_avg": 34.41,
+    "vram_used_gb_avg": 7.58,
+    "gpu_util_percent_avg": 90.38
+  }
+}

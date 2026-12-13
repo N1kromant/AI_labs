@@ -1,0 +1,62 @@
+Qwen3.5-9B # 1: phishing   -> phishing     4.346 c
+Qwen3.5-9B # 2: legitimate -> legitimate   1.718 c
+Qwen3.5-9B # 3: phishing   -> phishing     2.038 c
+Qwen3.5-9B # 4: legitimate -> legitimate   1.901 c
+Qwen3.5-9B # 5: phishing   -> phishing     1.794 c
+Qwen3.5-9B # 6: legitimate -> legitimate   1.498 c
+Qwen3.5-9B # 7: phishing   -> phishing     2.188 c
+Qwen3.5-9B # 8: legitimate -> legitimate   1.596 c
+Qwen3.5-9B # 9: phishing   -> phishing     1.971 c
+Qwen3.5-9B #10: legitimate -> legitimate   1.514 c
+Qwen3.5-9B #11: phishing   -> phishing     1.55 c
+Qwen3.5-9B #12: legitimate -> legitimate   1.89 c
+Qwen3.5-9B #13: phishing   -> phishing     1.927 c
+Qwen3.5-9B #14: legitimate -> legitimate   1.747 c
+Qwen3.5-9B #15: phishing   -> parse_error  2.213 c
+Qwen3.5-9B #16: legitimate -> legitimate   2.024 c
+Qwen3.5-9B #17: phishing   -> phishing     1.979 c
+Qwen3.5-9B #18: legitimate -> legitimate   1.936 c
+Qwen3.5-9B #19: phishing   -> phishing     1.995 c
+Qwen3.5-9B #20: legitimate -> legitimate   2.123 c
+Qwen3.5-9B #21: phishing   -> legitimate   1.921 c
+Qwen3.5-9B #22: legitimate -> legitimate   1.505 c
+Qwen3.5-9B #23: phishing   -> phishing     1.983 c
+Qwen3.5-9B #24: legitimate -> legitimate   1.524 c
+Qwen3.5-9B #25: phishing   -> phishing     1.81 c
+Qwen3.5-9B #26: legitimate -> legitimate   1.792 c
+Qwen3.5-9B #27: phishing   -> parse_error  2.0 c
+Qwen3.5-9B #28: legitimate -> legitimate   1.511 c
+Qwen3.5-9B #29: phishing   -> phishing     2.01 c
+Qwen3.5-9B #30: legitimate -> phishing     1.952 c
+Qwen3.5-9B: повторы готовы
+Qwen3.5-4B # 1: phishing   -> phishing     1.182 c
+Qwen3.5-4B # 2: legitimate -> legitimate   1.052 c
+Qwen3.5-4B # 3: phishing   -> phishing     1.032 c
+Qwen3.5-4B # 4: legitimate -> legitimate   1.038 c
+Qwen3.5-4B # 5: phishing   -> phishing     1.231 c
+Qwen3.5-4B # 6: legitimate -> legitimate   1.157 c
+Qwen3.5-4B # 7: phishing   -> phishing     1.177 c
+Qwen3.5-4B # 8: legitimate -> legitimate   0.921 c
+Qwen3.5-4B # 9: phishing   -> phishing     1.016 c
+Qwen3.5-4B #10: legitimate -> legitimate   1.096 c
+Qwen3.5-4B #11: phishing   -> phishing     1.259 c
+Qwen3.5-4B #12: legitimate -> legitimate   0.962 c
+Qwen3.5-4B #13: phishing   -> phishing     1.041 c
+Qwen3.5-4B #14: legitimate -> legitimate   1.089 c
+Qwen3.5-4B #15: phishing   -> phishing     0.978 c
+Qwen3.5-4B #16: legitimate -> legitimate   1.086 c
+Qwen3.5-4B #17: phishing   -> phishing     0.936 c
+Qwen3.5-4B #18: legitimate -> legitimate   0.913 c
+Qwen3.5-4B #19: phishing   -> phishing     1.28 c
+Qwen3.5-4B #20: legitimate -> legitimate   0.951 c
+Qwen3.5-4B #21: phishing   -> legitimate   0.969 c
+Qwen3.5-4B #22: legitimate -> legitimate   1.033 c
+Qwen3.5-4B #23: phishing   -> phishing     1.077 c
+Qwen3.5-4B #24: legitimate -> legitimate   1.034 c
+Qwen3.5-4B #25: phishing   -> phishing     1.123 c
+Qwen3.5-4B #26: legitimate -> legitimate   0.95 c
+Qwen3.5-4B #27: phishing   -> phishing     0.993 c
+Qwen3.5-4B #28: legitimate -> legitimate   1.076 c
+Qwen3.5-4B #29: phishing   -> phishing     1.131 c
+Qwen3.5-4B #30: legitimate -> phishing     1.363 c
+Qwen3.5-4B: повторы готовы

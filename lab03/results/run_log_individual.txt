@@ -1,0 +1,5 @@
+individual_prompt I1: 3.518 c, json_ok=True, pred=approve
+individual_prompt I2: 1.749 c, json_ok=True, pred=needs_clarification
+individual_prompt I3: 1.347 c, json_ok=True, pred=reject
+individual_prompt I4: 3.891 c, json_ok=True, pred=approve
+individual_prompt I5: 1.866 c, json_ok=True, pred=needs_clarification

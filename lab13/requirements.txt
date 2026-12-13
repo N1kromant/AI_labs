@@ -1,0 +1,5 @@
+# Only report generation needs third-party packages. Offline metrics/tests/runner use stdlib.
+python-docx>=1.1,<2
+matplotlib>=3.8,<4
+PyMuPDF>=1.24,<2
+Pillow>=10,<12

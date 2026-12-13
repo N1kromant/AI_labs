@@ -1,0 +1,29 @@
+{
+  "models": {
+    "e5-small": {
+      "backend": "sentence-transformers",
+      "name": "intfloat/multilingual-e5-small",
+      "query_prefix": "query: ",
+      "doc_prefix": "passage: ",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+    }
+  },
+  "main_model": "e5-small",
+  "k": 3,
+  "chunking": {
+    "documents_dir": "data/long_docs",
+    "schemes": {
+      "A_400": {
+        "size": 400,
+        "overlap": 80
+      },
+      "B_1000": {
+        "size": 1000,
+        "overlap": 150
+      },
+      "C_section": {
+        "by_section": true
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+﻿system_id,latency_mean,tokens_mean,points,fgd_format,distinct
+sys_01,29.62,876.33,"[18, 22, 22]",0,3
+sys_02,14.44,426.33,"[5, 5, 5]",0,3
+sys_03,21.92,648.0,"[13, 14, 12]",3,3

@@ -1,0 +1,9 @@
+{
+  "first_captcha": "Verifying you're not a bot",
+  "first_captcha_outcome": "One explicit owner-approved Verify click; passed; no further challenge solved",
+  "subsequent_read_error": "429 Internal Error",
+  "action": "Reported site_error and stopped; no evasion or further retry",
+  "read_error_time_window_utc": "2026-12-08 18:56–18:59",
+  "capture_correction": "C02–P03 original conversations re-read, first stale-node text discarded",
+  "review_pending": true
+}

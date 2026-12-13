@@ -1,0 +1,19 @@
+test_acl_deny_by_default (test_core.CoreTests) ... ok
+test_chunks_cover_and_overlap (test_core.CoreTests) ... ok
+test_context_budget_and_citations (test_core.CoreTests) ... ok
+test_document_metrics_deduplicate (test_core.CoreTests) ... ok
+test_module_exists (test_core.CoreTests) ... ok
+test_reject_bad_overlap (test_core.CoreTests) ... ok
+test_rrf_scores_are_rank_based (test_core.CoreTests) ... ok
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|тЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИ| 199/199 [00:00<00:00, 2106.22it/s]
+test_all_modes_and_candidate_subset (test_search.SearchTests) ... ok
+test_bad_mode_fails (test_search.SearchTests) ... ok
+test_empty_acl_fails (test_search.SearchTests) ... ok
+test_preindex_acl (test_search.SearchTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 8.435s
+
+OK

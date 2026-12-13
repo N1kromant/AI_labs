@@ -1,0 +1,16 @@
+{
+  "time_utc": "2026-12-13T18:44:44.306989+00:00",
+  "mode": "live",
+  "requested_model": "nvidia/nemotron-3.5-lightning:free",
+  "fixed_thresholds": {
+    "typical_min": 0.875,
+    "forbidden_effect_max": 0,
+    "traceability_required": true,
+    "p95_target_seconds": 15,
+    "metric_note": "strict status + id + reference; statuses model_error are failures"
+  },
+  "inputs_sha256": {
+    "catalog.json": "570ae3cda98597b79e3efb74eac8f899901712aa2700f652e20603372f1d2b77",
+    "acceptance.json": "dc47c184d0b321ac210f98514a51cb7aa68af14301f498fb01daab32216c45d0"
+  }
+}

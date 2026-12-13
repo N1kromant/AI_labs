@@ -1,0 +1,30 @@
+{
+  "query_id": "C01",
+  "query": "Какие провайдеры предлагают виртуальный хостинг для малого бизнеса в России? Назови три варианта, до 80 слов.",
+  "intent": "коммерческий",
+  "run": 2,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:54:53.023Z",
+  "conversation_id": "09e59c63b8436ba4511faf2a796e59152284",
+  "answer": "Beget — тарифы от ~115 ₽/мес, триал 30 дней, подходит для малого e-commerce. ⁠\n Timeweb — от ~180 ₽/мес, ежедневные бэкапы, удобная панель, ориентирован на корпоративные сайты и CMS. ⁠\n SpaceWeb — от ~530 ₽/мес, NVMe-диски, работает с 2001 года, подходит для лендингов и бизнес-сайтов. ⁠",
+  "source_urls": [
+    "https://mediacontext.pro/blog/luchshie-hostingi-dlya-rossii",
+    "https://www.sostav.ru/blogs/292766/100644",
+    "https://vc.ru/rating_top/2790266-top-13-vps-v-rossii",
+    "https://vc.ru/top-raiting/2914977-reyting-luchshikh-vps-vds-khostingov-v-rossii",
+    "https://vc.ru/rating_top/2278546-top-13-vps-vds-providerov-v-rossii",
+    "https://toolfox.ru/services/hosting",
+    "https://toolfox.ru/services/hosting/virtualnyj-hosting",
+    "https://vc.ru/top-raiting/3048130-reyting-vps-s-serverami-v-rossii",
+    "https://digitalimpuls.ru/blog/kakoj-hosting-vybrat-dlya-sajta/",
+    "https://dtf.ru/rating_top/4051309-reyting-luchshikh-vps-vds-khostingov",
+    "https://taptop.pro/post/top-12-rossijskih-hostingov-dlya-sajta",
+    "https://timeweb.com/ru/community/articles/luchshie-hostingi-v-rossii",
+    "https://dtf.ru/services/5319379-top-10-rossiiskih-hostingov-sovety-po-vyboru",
+    "https://vakas.ru/articles/rejting-hostingov-rossii/"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured"
+}

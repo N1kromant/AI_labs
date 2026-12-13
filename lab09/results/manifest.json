@@ -1,0 +1,24 @@
+{
+  "timestamp_utc": "2026-12-08T18:37:23Z",
+  "python": "3.10.11",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "embedding_device": "cpu",
+  "embedding_threads": 2,
+  "embedding_max_seq_length": 512,
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.14.1",
+    "matplotlib": "3.10.9",
+    "python-docx": "1.2.0"
+  },
+  "sha256": {
+    "data\\corpus.jsonl": "bbfb239e38fd4a9f89f7d439cb689a8688997cbe392fe209c739aa072412b835",
+    "data\\questions.jsonl": "7ab5b4553ff373a62eca62c57bf6b10f6d97332ab0f0e87ae8ef64f82adc98ed",
+    "configs\\experiments.json": "c1e9a2270a2e65e0f16a30226ea9f5d005bbb0df8b6993d1966f7491fd4a284d"
+  },
+  "timing_note": "query encoding: median of 3 warm runs; retrieval excludes query encoding, rerank separately; index building per chunk config; no GPU; not an isolated performance benchmark"
+}

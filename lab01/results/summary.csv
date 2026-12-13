@@ -1,0 +1,4 @@
+﻿model,avg_total,avg_correctness,avg_completeness,avg_instruction,avg_usefulness,avg_latency_s,median_latency_s,max_latency_s,avg_completion_tokens,avg_answer_chars,api_errors
+Qwen3.5-9B,7.6,1.8,2.0,2.0,1.8,4.85,4.26,10.81,138.0,504.0,0
+Qwen3.5-4B,7.0,1.5,1.9,2.0,1.6,3.3,3.03,6.29,156.1,591.4,0
+GLM-5.3-Flash,7.9,1.9,2.0,2.0,2.0,2.76,2.71,4.69,257.1,658.9,0

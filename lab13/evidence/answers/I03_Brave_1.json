@@ -1,0 +1,32 @@
+{
+  "query_id": "I03",
+  "query": "Как проверить поддержку PHP, баз данных и SSL перед переносом сайта на хостинг? Ответь кратко, до 80 слов.",
+  "intent": "информационный",
+  "run": 1,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:50:10.088Z",
+  "conversation_id": "09e51d901143e0e944f1fe5a7a03e310655c",
+  "answer": "PHP: сверьте версию и расширения (mysqli, mbstring, gd и т. ⁠\n д.) в панели хостинга или через phpinfo(). ⁠\n БД: уточните тип (MySQL/MariaDB), версию, кодировку utf8mb4 и лимиты; создайте тестовую базу и выполните простой запрос. SSL: проверьте возможность выпуска сертификата (например, Let's Encrypt), автоматическое продление и редирект HTTP → HTTPS. ⁠",
+  "source_urls": [
+    "https://era.host/ru/blog/testovyy-i-vremennyy-hosting",
+    "https://digbuy.ru/blog/chto-proverit-pered-perenosom-sajta-internet-magazina-na-vps/",
+    "https://hostingi.org/hosting-dlya-php-sajta-chto-proverit-pered-vyborom/",
+    "https://impossible-studio.com/hostingi/chto-vazhno-proverit-pered-perenosom-sajta-na-novyj-hosting",
+    "https://seo-round.ru/kak-vybrat-hosting-dlya-sajta/",
+    "https://stimylrosta.com.ua/instrumenty-vebmastera/osnovnye-priznaki-kachestvennogo-khostinga",
+    "https://maryproject.ru/blog/kak-perenesti-sajt-na-drugoj-xosting-bez-poteri-seo/",
+    "https://cloud.servermall.ru/blog/chto-delat-esli-sajt-ne-otkryvaetsya-posle-perenosa-na-vps-dns-ssl-firewall-nginx-i-baza-dannyh/",
+    "https://mpns.by/trebovaniya-wordpress-k-hostingu-v-belarusi-php-i-mysql-ssd-i-limity/",
+    "https://web-puls.ru/blog/monitoring/proverka-sajta-posle-perenosa-na-hosting/",
+    "https://cinar.ru/blog/perenos-sajta-drugoj-hosting",
+    "https://xn----dtbbgfn9agfljcdlad2c.xn--p1ai/%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-wordpress-%D0%BA-%D1%85%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B3%D1%83/",
+    "https://adminvps.ru/blog/perenos-sajta-na-drugoj-hosting/",
+    "https://xn----dtbbgfn9agfljcdlad2c.xn--p1ai/%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%BE%D1%81-wordpress-%D0%BD%D0%B0-%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B9-%D1%85%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B3/",
+    "https://hostingi.org/kak-zagruzit-sajt-na-hosting-i-ne-zaputatsya-v-fajlah-baze-i-domene/",
+    "https://seointellect.ru/media/kak-perenesti-sajt-na-drugoj-khosting/"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured"
+}

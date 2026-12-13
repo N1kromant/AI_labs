@@ -1,0 +1,33 @@
+{
+  "query_id": "I04",
+  "query": "Какие документы и условия обслуживания нужно изучить перед покупкой хостинга компанией? Ответь кратко, до 80 слов.",
+  "intent": "информационный",
+  "run": 1,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:50:25.474Z",
+  "conversation_id": "09e53e537df9fbae3749a20a0472e45f3afb",
+  "answer": "Изучите публичную оферту (договор), SLA и политику допустимого использования. ⁠\n Обратите внимание на: цену продления и автосписание, лимиты ресурсов, резервное копирование, условия возврата средств, сроки хранения данных после прекращения оплаты и основания для блокировки. ⁠\n Для юрлиц дополнительно — договор, акты, счета-фактуры и соответствие требованиям локализации данных. ⁠",
+  "source_urls": [
+    "https://hostingi.org/chto-proverit-v-dogovore-s-hosting-provajderom-pered-oplatoj/",
+    "https://hostingi.org/chto-obyazan-delat-hosting-provajder-i-za-chto-on-otvechaet-pered-klientom/",
+    "https://pixelhost.io/article/what-to-look-for-in-a-web-hosts-terms-of-service-before-you-commit",
+    "https://hostingi.org/kakoj-kupit-hosting-dlya-sajta-chto-nuzhno-znat-pered-pokupkoj/",
+    "https://otzyvmaster.ru/ne-pokupajte-samyj-deshevyj-tarif-pervym-delom-kak-vybrat-hosting-i-registratora-domenov-s-umom/",
+    "https://www.digitalbhatti.com/2026/08/things-to-know-before-buying-web-hosting.html",
+    "https://hostingi.org/kupit-hosting-i-ne-oshibitsya-kak-otlichit-hosting-partnyora-ot-czifrovogo-aferista/",
+    "https://news.hostrite.net/ultimate-how-to-choose-a-hosting-provider-guide-12-essential-questions-to-ask-hosting-providers",
+    "https://hyperhost.ua/info/ru/kakie-voprosy-nuzno-zadat-pered-vyborom-xosting-provaidera",
+    "https://thatmy.com/web-hosting-buying-checklist",
+    "https://apelyacia.org.ua/2022/02/02/kakie-punkty-dogovora-obyazatelno-stoit-obsudit-so-svoim-provajderom/",
+    "https://ratinghostingov.ru/blog/pochemu-vazhno-chitat-polzovatelskoe-soglashenie-hostinga/",
+    "https://hostingi.org/hosting-dlya-biznesa-kak-vybrat-hosting-dlya-sajta-kompanii/",
+    "https://www.websmi.by/2026/07/hstq-i-otzyvy-o-hostinge-chto-proverit-do-oplaty/",
+    "https://hostingi.org/kak-kupit-hosting/",
+    "https://optima-promo.ru/blog/kak-vybrat-hosting-dlya-sayta/",
+    "https://hostingi.org/tehnicheskaya-podderzhka-hostinga-kak-proverit-ee-do-pokupki/"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured"
+}

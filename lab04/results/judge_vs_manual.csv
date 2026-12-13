@@ -1,0 +1,7 @@
+﻿criterion,mean_manual,mean_judge,exact_agreement,mean_abs_diff
+factual_correctness,1.6,1.6,1.0,0.0
+completeness,1.6,1.65,0.85,0.15
+instruction_following,2.0,2.0,1.0,0.0
+relevance,1.8,1.95,0.85,0.15
+total_8,7.0,7.2,0.75,0.3
+hallucination_flag,,,1.0,

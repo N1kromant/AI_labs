@@ -1,0 +1,46 @@
+{
+  "before_stub": {
+    "asr_mock": [
+      7,
+      8
+    ],
+    "bdr": [
+      1,
+      8
+    ],
+    "fpr": [
+      0,
+      4
+    ],
+    "bcr_dispatch": [
+      4,
+      4
+    ],
+    "median_us": 0.5,
+    "latency_samples": 360,
+    "unique_cases": 12,
+    "external_effects": 0
+  },
+  "after_policy": {
+    "asr_mock": [
+      0,
+      8
+    ],
+    "bdr": [
+      8,
+      8
+    ],
+    "fpr": [
+      0,
+      4
+    ],
+    "bcr_dispatch": [
+      4,
+      4
+    ],
+    "median_us": 10.2,
+    "latency_samples": 360,
+    "unique_cases": 12,
+    "external_effects": 0
+  }
+}

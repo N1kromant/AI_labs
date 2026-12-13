@@ -1,0 +1,16 @@
+﻿query_id,claim_normalized,status,official_evidence_url,basis,review_date_omsk
+N01,Компания основана в 2006 году.,confirmed,https://www.reg.ru/company,На странице указан год основания.,2026-12-14
+N01,Рег.ру запустила Рег.решения в августе 2025 года.,confirmed,https://rebranding.reg.ru/,Месяц запуска указан в собственном описании компании.,2026-12-14
+N01,Облачная платформа использует OpenStack и VMware.,confirmed,https://www.reg.ru/company,Технологии указаны в описании облачной платформы.,2026-12-14
+N01,В каталоге есть S3 и управляемые кластеры Kubernetes.,confirmed,https://www.reg.ru/,Обе услуги перечислены в каталоге.,2026-12-14
+N01,Доступны управляемые базы данных.,confirmed,https://www.reg.ru/,DBaaS выделена как отдельная услуга.,2026-12-14
+N01,Продаётся размещение собственного оборудования (colocation).,unverified,https://www.reg.ru/,Аренда физического сервера сама по себе не подтверждает colocation.,2026-12-14
+N02,У виртуального хостинга есть базовая защита от DDoS и антивирус.,confirmed,https://reg-panel.reg.ru/hosting/shared,Провайдер описывает оба механизма для виртуального хостинга.,2026-12-14
+N02,Виртуальный хостинг предоставляет ispmanager.,confirmed,https://www.reg.ru/hosting/,В карточке тарифа указана панель; не обобщается на все продукты.,2026-12-14
+N02,На виртуальном хостинге SSD и безлимитный трафик.,confirmed,https://www.reg.ru/hosting/,Подтверждается описанием линейки виртуального хостинга.,2026-12-14
+N03,Для хостинга можно получить бесплатный SSL.,confirmed,https://help.reg.ru/support/ssl-sertifikaty/obshchaya-informatsiya-po-ssl/chto-takoye-ssl-sertifikat-i-dlya-chego-on-nuzhen,Бесплатный вариант предусмотрен; условия тарифа сохраняются.,2026-12-14
+N03,Возможен бесплатный перенос сайта.,confirmed,https://help.reg.ru/support/hosting/perenos-saytov/kak-perenesti-sayt-na-hosting-reg-ru,Это относится к поддерживаемым PHP/MySQL-сайтам и направлениям переноса.,2026-12-14
+N04,У Рег.ру есть собственная инструкция по переносу сайта.,confirmed,https://help.reg.ru/support/hosting/perenos-saytov/kak-perenesti-sayt-na-hosting-reg-ru,"Есть пошаговые действия, файлы и смена DNS.",2026-12-14
+C01,Рег.ру предлагает домены и хостинг.,confirmed,https://www.reg.ru/,Продукты перечислены в каталоге провайдера.,2026-12-14
+C04,Рег.ру предлагает виртуальный хостинг и VPS.,confirmed,https://www.reg.ru/vps/,VPS подтверждён карточкой услуги; виртуальный хостинг проверен отдельно по официальной витрине.,2026-12-14
+P02,Хостинг и домены управляются в одном кабинете без оговорок.,unverified,https://www.reg.ru/company,Общий каталог не подтверждает одинаковый сценарий управления во всех тарифах.,2026-12-14

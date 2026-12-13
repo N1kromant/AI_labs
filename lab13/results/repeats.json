@@ -1,0 +1,14 @@
+[
+  {
+    "system": "Ask Brave",
+    "pairs": 5,
+    "same_full_text": 0,
+    "same_mention": 5
+  },
+  {
+    "system": "web-search → local Qwen3.5-4B",
+    "pairs": 5,
+    "same_full_text": 1,
+    "same_mention": 5
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "query_id": "R04",
+  "query": "Какие типичные ошибки допускает малый бизнес при выборе и смене хостинга? Ответь кратко, до 80 слов.",
+  "intent": "риски и доверие",
+  "run": 1,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:53:53.351Z",
+  "conversation_id": "09e54f401880346f0503125833afc896e836",
+  "answer": "Типичные ошибки: выбор по минимальной цене и вера в «безлимит» с скрытыми лимитами; игнорирование SLA, качества поддержки и реального аптайма; хранение почты на том же сервере, что и сайт; выбор сервера далеко от аудитории; оформление хостинга на подрядчика, а не на юрлицо; отсутствие собственных бэкапов и плана масштабирования. ⁠\n При смене: не делать полный бэкап, не проверять сайт на новом хостинге до переключения DNS и не оставлять старый хостинг как путь отката. ⁠",
+  "source_urls": [
+    "https://impossible-studio.com/hostingi/kakie-oshibki-chashhe-vsego-dopuskayut-pri-vybore-hostinga/",
+    "https://newhostgatorcoupon.com/common-hosting-for-small-business-mistakes-to-avoid/",
+    "https://golosinfo.com/news/tipichnye_oshibki_pri_vybore_khostinga_i_kak_ikh_izbezhat/2025-05-27-57846",
+    "https://posiflex.com.ua/kak-ne-osibitsia-pri-vybore-xostinga-dlia-saita-kompanii/",
+    "https://seogift.ru/news/press-release/2534-kakoy-hosting-vybrat-i-pochemu-eto-reshenie-nelzya-prinimat-naugad/",
+    "https://proginter.com/blog/five-hosting-mistakes-small-businesses-make-in-year-one-and-how-to-avoid-them",
+    "https://www.up-im.ru/blog/chto-takoe-hosting/",
+    "https://blog.hostingshouse.com/7-common-domain-and-hosting-mistakes-for-startups/",
+    "https://7-news.ru/kak-vybrat-nadjozhnyj-hosting-dlja-sajta-chek-list-dlja-novichka/",
+    "https://scalehost.ru/blog/hosting-dlya-biznesa-kak-vybrat/",
+    "https://gatchina-news.ru/novosti/top-5-oshibok-pri-arende-virtual-nogo-servera-i-kak-ih-izbezhat/",
+    "https://impossible-studio.com/hostingi/kak-vybrat-hosting-dlya-sajta-chtoby-izbezhat-problem-posle-rosta-proekta/",
+    "https://impossible-studio.com/hostingi/kakie-oshibki-chashhe-vsego-dopuskayut-pri-pokupke-hostinga-dlya-sajta/",
+    "https://serv.host/articles/67/",
+    "https://experthosting.ru/5-oshibok-pri-vybore-hostinga-kotorye-ubyut-tvoy-sayt/",
+    "https://proinsurer.com.ua/kak-vybrat-nadeznyi-xosting-dlia-biznesa-na-cto-obratit-vnimanie/"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured"
+}

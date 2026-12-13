@@ -1,0 +1,16 @@
+{
+  "backend": "local",
+  "started_utc": "2026-12-08T18:42:08.926608+00:00",
+  "python": "3.10.11",
+  "model": "lab06-qwen4b",
+  "system": "Отвечай точно и структурированно, на русском языке. Соблюдай требуемый формат ответа.",
+  "temperature": 0.2,
+  "max_tokens": 1500,
+  "dataset_sha256": "bfaf4e3c1aedfd1e5c5ab6dfd39721b33bfb7bc502e08969a205330cf7b2d380",
+  "stream": true,
+  "retries": 0,
+  "reasoning": {
+    "reasoning_effort": "none"
+  },
+  "finished_utc": "2026-12-08T18:44:12.317829+00:00"
+}

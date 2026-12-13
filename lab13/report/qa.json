@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-08T19:15:13.307309+00:00",
+  "pdf_pages": 14,
+  "all_pages_visually_reviewed": true,
+  "changed_pages_rechecked": [
+    3,
+    7
+  ],
+  "blank_pages": 0,
+  "text_outside_page": 0,
+  "unit_tests_passed": 7,
+  "artifact_validator": "PASS: 20 queries, 50 JSON/TXT answers, 25 raw local responses and input hashes, 30 claim-count consistency, 15 source-linked facts",
+  "local_runner_dry_check": "PASS: 20 fresh search inputs; no LLM call",
+  "pending": [
+    "second-student five-row review",
+    "strict two-independent-external-systems requirement; controlled local baseline requires acceptance",
+    "complete Brave inline citation attribution / exhaustive claims audit"
+  ],
+  "deliverable_sha256": {
+    "ЛР13.docx": "340ab23425845187b16b9068e6165a729fcd1f3e0489ef13fccc56e04ea05471",
+    "ЛР13.pdf": "6ac5713ca6a91e9394e71175967a89349e7591ed6d1bbc423fefd288ac3c8c42"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "query_id": "N02",
+  "checked_at": "2026-12-08T18:43:14.793Z",
+  "answer": "Ключевые возможности виртуального хостинга Рег.ру для небольшого корпоративного сайта:\n\nПанель управления (ISPmanager, cPanel или Plesk) — удобное управление доменами, базами данных, почтой и файлами без администрирования сервера. ⁠\n\nПоддержка актуальных версий PHP (7.4–8.5) и баз данных MySQL/MariaDB — совместимость с популярными CMS (WordPress, Битрикс, Joomla и др.). ⁠\n\nБесплатный SSL-сертификат Let's Encrypt — автоматическое HTTPS для безопасности. ⁠\n\nАвтоматические резервные копии (до 30 бэкапов) — защита от потери данных. ⁠\n\nКорпоративная почта на домене — профессиональные адреса вида info@site.ru. ⁠\n\nЗащита от DDoS и антивирусная проверка — базовая безопасность «из коробки». ⁠\n\nFTP/SFTP/SSH-доступ — гибкость в загрузке файлов и настройках. ⁠\n\nЕдиный личный кабинет — домен, DNS, хостинг, SSL и почта в одном месте, что упрощает управление. ⁠",
+  "source_urls": [
+    "https://vc.ru/services/2951889-reg-ru-obzor-plyusy-i-minusy",
+    "https://afftimes.com/services/reg-ru/",
+    "https://hosting-hunter.ru/hosting/reg-ru/",
+    "https://hosting-hunter.ru/reg-ru/kak-vybrat-tarif-hostinga-reg-ru-dlya-sajta-sajt/",
+    "https://dtf.ru/uchionline/2882035-vsya-pravda-o-regru-otzyvy-plyusy-i-minusy-obzor-eksperta",
+    "https://dieg.info/en/review/regru-en/",
+    "https://help.reg.ru/support/hosting/zakaz-hostinga-rabota-s-uslugoy/sovety-po-vyboru-tarifa-hostinga",
+    "https://zettabyte.ru/blog/reg-ru-obzor/",
+    "https://hostfitly.ru/hosts/regru/",
+    "https://hostingi.org/hosting-dlya-sajta-kompanii-kakoj-vybrat-dlya-biznesa/",
+    "https://hostingi.org/hosting-dlya-biznesa-kak-vybrat-hosting-dlya-sajta-kompanii/",
+    "https://hostingi.org/kak-vybrat-hosting-dlya-sajta-kompanii/",
+    "https://hosting-hunter.ru/compare-hosting/reg-ru-vs-spaceweb/",
+    "https://avenuesoft.ru/hosting/obzor_regru.html",
+    "https://pikabu.ru/story/regru_otzyivyi_chto_govoryat_polzovateli_o_khostinge_i_konstruktore_saytov_14310867"
+  ],
+  "intent": "брендовый",
+  "query": "Какие возможности виртуального хостинга Рег.ру важны для небольшого корпоративного сайта? Ответь кратко, до 80 слов.",
+  "system": "Ask Brave",
+  "run": 1,
+  "status": "ok",
+  "model_version": "not displayed",
+  "search_mode": "Ask web",
+  "region": "cloud egress; not measured",
+  "language": "ru",
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "capture_method": "rendered .message.assistant.llm-output innerText plus visible Results links; no answer edits"
+}

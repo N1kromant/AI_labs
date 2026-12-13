@@ -1,0 +1,4 @@
+﻿top_p,runs,distinct_texts,distinct_name_sets,distinct_names_total,latency_mean,tokens_mean
+0.2,5,3,1,5,4.87,140.8
+0.6000000000000001,5,5,5,21,5.81,169.8
+1.0,5,5,5,23,5.86,170.8

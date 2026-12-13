@@ -1,0 +1,33 @@
+{
+  "query_id": "N01",
+  "query": "Чем занимается компания Рег.ру и какие услуги для бизнеса она предлагает?",
+  "intent": "брендовый",
+  "run": 2,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:54:13.380Z",
+  "conversation_id": "09e50686afbdcf9612000459398ca198fd88",
+  "answer": "Рег.ру (ООО «Регистратор доменных имён Рег.ру») — крупнейший российский аккредитованный регистратор доменных имён и хостинг-провайдер, работающий с 2006 года. ⁠\n Компания предлагает полный спектр продуктов для создания и продвижения бизнеса в онлайне:\n\nНаправление\tЧто входит\nДомены\tРегистрация и обслуживание в 750+ зонах (.ru, .рф, .su, gTLD), аукционы, доменный брокер\nХостинг и серверы\tОбщий и VIP-хостинг, VPS/VDS, аренда физических серверов\nОблако (Рег.облако)\tIaaS/PaaS/SaaS на базе OpenStack и VMware: VPS, Kubernetes, DBaaS, объектное хранилище S3, bare metal\nСайты и почта\tКонструктор сайтов (no-code), корпоративная почта на домене\nБезопасность\tSSL-сертификаты (GlobalSign, ТЦИ, Wildcard), DDoS-защита\nПродвижение\tSEO, настройка рекламы, SMM, веб-чат с клиентами\nРег.решения\tГотовые пакеты «под ключ» для малого бизнеса: сайт, почта, логотип, продвижение, эквайринг, онлайн-запись — от 170+ отраслевых решений (бьюти, медицина, маркетплейсы и др.)\nДополнительно\tОнлайн-бухгалтерия, виртуальный офис, интернет-эквайринг, облачное хранилище\n\nВ 2026 году компания прошла ребрендинг и перешла к сервисной модели: для предпринимателей без IT-навыков — линейка «Рег.решения» (комплекс услуг под ключ), для IT-специалистов — привычная модель самостоятельного выбора доменов, хостинга и облачной инфраструктуры. ⁠",
+  "source_urls": [
+    "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B3.%D1%80%D1%83",
+    "https://showcase-static.reg.ru/company",
+    "https://www.cbinsights.com/company/regru",
+    "https://www.mobilecomm.ru/tsifrovaya-korzinka-rossijskogo-biznesa",
+    "https://www.reg.ru/company/news/12831",
+    "https://ru.ruwiki.ru/wiki/Reg.ru",
+    "https://www.comnews.ru/content/243431/2026-01-26/2026-w05/1010/regru-provel-rebrending-i-pereshel-k-servisnoy-modeli-okazaniya-uslug-dlya-biznesa",
+    "https://akta.pro/company-profiles/0006q6m/reg-ru",
+    "https://www.tadviser.ru/index.php/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F:%D0%A0%D0%B5%D0%B3.%D1%80%D1%83_(%D0%A0%D0%B5%D0%B3.%D1%80%D1%83_%D0%94%D0%BE%D0%BC%D0%B5%D0%BD%D1%8B_%D0%A5%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B3_%D0%A0%D0%94%D0%A5)_%D1%80%D0%B0%D0%BD%D0%B5%D0%B5_Reg.ru",
+    "https://www.cnews.ru/news/line/2025-08-26_regru_zapuskaet_tsifrovoj",
+    "https://vc.ru/services/2180587-reg-ru-tsifrovoy-biznes-khab",
+    "https://www.tadviser.ru/index.php/%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82:%D0%A0%D0%B5%D0%B3.%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F",
+    "https://www.reg.ru/solutions/product/business-promotion",
+    "https://help.reg.ru/support/reg-reshenia/vse-podpiski/regresheniye-dlya-razvitiya-svoego-dela-solo",
+    "https://www.reg.ru/solutions/product/business-development",
+    "https://www.1c-bitrix.ru/partners/323837.php",
+    "https://vk.ru/regru"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured"
+}

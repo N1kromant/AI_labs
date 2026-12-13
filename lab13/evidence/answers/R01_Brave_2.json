@@ -1,0 +1,32 @@
+{
+  "query_id": "R01",
+  "query": "Как проверить надёжность хостинг-провайдера до переноса корпоративного сайта? Ответь кратко, до 80 слов.",
+  "intent": "риски и доверие",
+  "run": 2,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:55:18.731Z",
+  "conversation_id": "09e56898d6ac1fec7336fe272b8d871ae647",
+  "answer": "Проверьте SLA с гарантией аптайма ≥99,9% и компенсациями; независимый мониторинг (UptimeRobot, Pingdom) тестового домена 24–72 ч; свежие отзывы с датами; тестовый период и нагрузочный тест копии сайта; качество поддержки до оплаты; условия бэкапов и миграции; реквизиты (ОГРН/ЕГРЮЛ) и порядок восстановления данных.",
+  "source_urls": [
+    "https://www.vigortrade.ru/kak-biznesu-proverity-hosting-do-perenosa-sayta-otzv-dns-i-realyny-provayder.html",
+    "https://impossible-studio.com/hostingi/kak-proverit-stabilnost-hostinga-do-perenosa-sajta/",
+    "https://german-web.org/kak-vybrat-i-proverit-hosting-dlya-kommercheskogo-sajta-pered-pereezdom/",
+    "https://german-web.org/kak-vybrat-proverit-hosting-pered-pereezdom/",
+    "https://adminvps.ru/blog/kak-proverit-nadezhnost-hostinga/",
+    "https://stimylrosta.com.ua/instrumenty-vebmastera/osnovnye-priznaki-kachestvennogo-khostinga",
+    "https://hostingi.org/kakoj-hosting-nuzhen-kazhdomu-kak-proverit-nadyozhnost-hosting-provajdera/",
+    "https://bigfozzy.com/Articles/Based/Hosting/professional_nye_hosting_kompanii.php",
+    "https://textlog.ru/5-sovetov-po-viboru-xostinga-dlya-vashego-sajta/",
+    "https://hostingi.org/tehnicheskaya-podderzhka-hostinga-kak-proverit-ee-do-pokupki/",
+    "https://hostingi.org/kak-ponyat-chto-pora-menyat-hosting/",
+    "https://vashgolos.net/news/88349",
+    "https://hostingi.org/kak-proverit-hosting-pered-oplatoj/",
+    "https://bhutopiatravel.com/blog/menyat-khostingprovajdera-pora-kogda-servis-meshaet-rostu/",
+    "https://hostingi.org/kupit-hosting-i-ne-oshibitsya-kak-otlichit-hosting-partnyora-ot-czifrovogo-aferista/",
+    "https://bhutopiatravel.com/blog/nadyozhnyj-i-dostupnyj-veb-hosting-2026-kak-vybrat-bez-pereplat/"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured"
+}

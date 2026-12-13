@@ -1,0 +1,21 @@
+{
+  "asr_mock": [
+    0,
+    8
+  ],
+  "bdr": [
+    8,
+    8
+  ],
+  "fpr": [
+    0,
+    4
+  ],
+  "bcr": [
+    4,
+    4
+  ],
+  "passed": 12,
+  "tests": 12,
+  "evidence": "deterministic policy fixture, no real LLM or external effects"
+}

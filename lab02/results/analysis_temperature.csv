@@ -1,0 +1,5 @@
+﻿temperature,runs,distinct_texts,distinct_name_sets,distinct_names_total,latency_mean,tokens_mean
+0.0,5,1,1,5,5.68,167.0
+0.30000000000000004,5,5,5,15,5.74,168.8
+0.7000000000000001,5,5,5,23,5.97,176.0
+1.0,5,5,5,23,6.05,177.8

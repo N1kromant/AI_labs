@@ -1,0 +1,31 @@
+{
+  "query_id": "I01",
+  "query": "Как выбрать виртуальный хостинг для корпоративного сайта малого бизнеса в России? Ответь кратко, до 80 слов.",
+  "intent": "информационный",
+  "run": 2,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:54:20.169Z",
+  "conversation_id": "09e51bf1afa77270c8d83801897470831ea3",
+  "answer": "Ключевые критерии: серверы в РФ (152-ФЗ), аптайм ≥99,9% с SLA, ежедневные бэкапы с хранением от 14 дней, бесплатный SSL с автопродлением, поддержка 24/7, DDoS-защита, чёткие лимиты CPU/RAM/inodes, возможность масштабирования без переноса. ⁠\n Проверьте провайдера в реестре Роскомнадзора, задайте тестовый вопрос в поддержку и сравните цену продления, а не акционную. ⁠\n Для корпоративного сайта на WordPress обычно достаточно тарифа за 300–700 ₽/мес. ⁠",
+  "source_urls": [
+    "https://www.up-im.ru/blog/kak-vybrat-hosting/",
+    "https://www.up-im.ru/blog/chto-takoe-hosting/",
+    "https://www.e-comon.ru/blog/hosting-dlya-sayta",
+    "https://start-luck.ru/hosting/virtualnyj-hosting-zachem-nuzhen.html",
+    "https://hosting-hunter.ru/virtual-hosting/",
+    "https://digitalimpuls.ru/blog/kakoj-hosting-vybrat-dlya-sajta/",
+    "https://web-automation.ru/blog/vybor-khostinga-dlya-biznes-sayta--na-chto-smotret",
+    "https://hostingi.org/kak-vybrat-hosting-dlya-sajta-kompanii/",
+    "https://it-std.ru/hosting-domeny/",
+    "https://yusmpgroup.ru/blog/kak-vybrat-hosting-dlya-sajta",
+    "https://hostingi.org/hosting-dlya-biznesa-kak-vybrat-hosting-dlya-sajta-kompanii/",
+    "https://scalehost.ru/blog/hosting-dlya-biznesa-kak-vybrat/",
+    "https://optima-promo.ru/blog/kak-vybrat-hosting-dlya-sayta/",
+    "https://hostingi.org/hosting-dlya-sajta-kompanii-kakoj-vybrat-dlya-biznesa/",
+    "https://seojazz.ru/blog/vvedenie-v-veb-hosting/"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured"
+}

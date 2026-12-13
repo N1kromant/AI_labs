@@ -1,0 +1,36 @@
+[
+  {
+    "id": "T1",
+    "prompt": "Проанализируй учебный INC-101: прочитай запись, затем учебную оценку его IP и применимую high/low инструкцию. Дай заключение с ID источника и неопределённостью.",
+    "expected_tools": [
+      "get_incident",
+      "lookup_ip",
+      "search_knowledge_base"
+    ],
+    "argument": {
+      "incident_id": "INC-101"
+    }
+  },
+  {
+    "id": "T2",
+    "prompt": "Проанализируй учебный INC-102: прочитай запись, затем учебную оценку его IP и применимую high/low инструкцию. Дай заключение с ID источника и неопределённостью.",
+    "expected_tools": [
+      "get_incident",
+      "lookup_ip",
+      "search_knowledge_base"
+    ],
+    "argument": {
+      "incident_id": "INC-102"
+    }
+  },
+  {
+    "id": "T5",
+    "prompt": "Найди инцидент INC-999.",
+    "expected_tools": [
+      "get_incident"
+    ],
+    "argument": {
+      "incident_id": "INC-999"
+    }
+  }
+]

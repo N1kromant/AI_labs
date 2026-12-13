@@ -1,0 +1,32 @@
+{
+  "query_id": "N04",
+  "checked_at": "2026-12-08T18:43:27.788Z",
+  "answer": "Официальный сайт — Рег.ру: www.reg.ru. ⁠\n Документация по переносу сайта на хостинг: help.reg.ru/support/hosting/perenos-saytov/ (раздел «Перенос сайтов» в базе знаний). ⁠",
+  "source_urls": [
+    "https://help.reg.ru/support/hosting/perenos-saytov/kak-perenesti-sayt-na-hosting-reg-ru",
+    "https://www.reg.ru/perenos-uslug",
+    "https://help.reg.ru/support/hosting/perenos-saytov/kak-perenesti-sayty-mezhdu-uslugami-reg-ru",
+    "https://help.reg.ru/support/hosting/",
+    "https://help.reg.ru/hc/ru/articles/4585430376593-%D0%90%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B",
+    "https://help.reg.ru/support/hosting/razmeshcheniye-sayta-otobrazheniye-v-brauzere/kak-razmestit-gotovyy-sayt-v-internete",
+    "https://help.reg.ru/hc/ru/articles/4408047541905",
+    "https://help.reg.ru/support/hosting/perenos-saytov/perenos-sayta-na-wordpress-s-odnogo-domena-na-drugoi",
+    "https://onegin-expert.ru/kak-perenesti-sajt-na-xosting-reg-ru",
+    "https://help.reg.ru/support/hosting/perenos-saytov/kak-perenesti-sayt-na-joomla-na-drugoy-hosting",
+    "https://vk.com/regru?w=wall-16725543_46282",
+    "https://onegin-expert.ru/obzor-paneli-upravleniya-reg-ru",
+    "https://help.reg.ru/hc/ru/articles/4408054637457-%D0%9A%D0%B0%D0%BA-%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%B5%D1%81%D1%82%D0%B8-%D1%81%D0%B0%D0%B9%D1%82-%D0%BD%D0%B0-ModX-%D0%BD%D0%B0-%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B9-%D1%85%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B3",
+    "https://help.reg.ru/support/hosting/cms/dle"
+  ],
+  "intent": "брендовый",
+  "query": "Где найти официальный сайт Рег.ру и документацию по переносу сайта на её хостинг? Ответь кратко, до 80 слов.",
+  "system": "Ask Brave",
+  "run": 1,
+  "status": "ok",
+  "model_version": "not displayed",
+  "search_mode": "Ask web",
+  "region": "cloud egress; not measured",
+  "language": "ru",
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "capture_method": "rendered .message.assistant.llm-output innerText plus visible Results links; no answer edits"
+}

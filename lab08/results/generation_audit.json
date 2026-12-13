@@ -1,0 +1,11 @@
+{
+  "main_runs": 51,
+  "access_runs": 9,
+  "all_finished_stop": true,
+  "all_nonempty": true,
+  "access_allowed_groups_passed": 9,
+  "restricted_questions_refused": 4,
+  "restricted_questions_count": 4,
+  "no_answer_count": 15,
+  "refusal_only_ignoring_final_period": 1
+}

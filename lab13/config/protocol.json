@@ -1,0 +1,43 @@
+{
+  "company": "Рег.ру",
+  "official_domain": "reg.ru",
+  "aliases": [
+    "Рег.ру",
+    "REG.RU",
+    "Reg.ru",
+    "РЕГ.РУ"
+  ],
+  "query_count": 20,
+  "repeat_ids": [
+    "N01",
+    "I01",
+    "C01",
+    "P01",
+    "R01"
+  ],
+  "language": "ru",
+  "region": "cloud egress; not measured",
+  "external_systems": [
+    "Ask Brave",
+    "Perplexity"
+  ],
+  "baseline": "web_search snapshots + local Qwen3.5-4B; controlled baseline, not independent external GEO engine",
+  "baseline_model": "qwen3.5-4b",
+  "temperature": 0.0,
+  "max_tokens": 1200,
+  "reasoning_effort": "none",
+  "source_selection": "first 5 returned results, max 1000 characters each; original raw result saved",
+  "second_student_review": "pending, blank five-row sheet data/second_review.csv",
+  "completed_systems": [
+    "Ask Brave",
+    "web-search → local Qwen3.5-4B (controlled baseline, not independent commercial AI search)"
+  ],
+  "external_systems_attempted": [
+    "Ask Brave",
+    "Perplexity (N01 only; sign-in required, no answer)"
+  ],
+  "claim_audit_scope": "30 targeted assertions, not exhaustive",
+  "citation_scope": "verified lower bound, Brave inline citation map missing",
+  "baseline_actual_count": 25,
+  "brave_actual_count": 25
+}

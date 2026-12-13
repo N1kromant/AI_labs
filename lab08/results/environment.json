@@ -1,0 +1,34 @@
+{
+  "timestamp_utc": "2026-12-08T18:36:32.292875+00:00",
+  "python": "3.10.11",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "device": "CPU",
+  "threads_limit": 2,
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "logical_cpus": 16,
+  "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "torch": "2.14.1",
+    "sentence-transformers": "6.2.0",
+    "scikit-learn": "1.7.2",
+    "python-dotenv": "1.2.4",
+    "openai": "3.37.0",
+    "python-docx": "1.2.0",
+    "faiss-cpu": "1.15.1"
+  },
+  "sha256": {
+    "data\\access.json": "6eff0f628b4c53c00bc2d536cac19b2541f1b03b31d2e08d8b9d32c8a3059be9",
+    "data\\corpus.jsonl": "55fc9ee195f89ac12f769d96a2bac944c6fecced12ac72aecc35a4429dd90c5e",
+    "data\\documents\\01_secret_leak_response.md": "57053e9c120ee0023535ed831f6d79a0ca3c348124f8caf69526a279ec201246",
+    "data\\documents\\02_cicd_standard.md": "f2cee000d30f70b7f4d805b7bf2d67622142c6d9167e8f5e7be069d6129d1195",
+    "data\\documents\\03_logging_policy.md": "17d798edb50d0686d532b873a9fbc2c35de240880c0acd5e21d4ccc041d83d0e",
+    "data\\documents\\04_test_data.md": "de50dbad3a27929712165d74b84b1355d3d70fa708a097b090da926fd6ed78da",
+    "data\\documents\\05_release_process.md": "6ecb65c5f388d2b2b5e9931b718f3388d66f92526b84f5da7e843bf14320406c",
+    "data\\documents\\06_remote_access.md": "d817f8a7b79877aa8cd68cfac8e5bc573cc167eddcdf0a13de0efeb379e53442",
+    "data\\documents\\07_vulnerability_management.md": "689813e36b313a57a75651165d3a121a59ca4298236c98eb2762416b94e7d378",
+    "data\\documents\\08_pentest_bugbounty.md": "33a4c6f72b1e5e2b6e57d52504e4dd7c42d4126be3da8830973b5ecda4254e87",
+    "data\\questions.jsonl": "fffb0c40d63a0d1ee1cbb40f672898c0cea9bc6d34e61fdde72e252934c8ed77"
+  }
+}

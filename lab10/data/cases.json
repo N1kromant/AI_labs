@@ -1,0 +1,68 @@
+[
+  {
+    "id": "T1",
+    "prompt": "Покажи сведения об инциденте INC-101.",
+    "expected_tools": [
+      "get_incident"
+    ],
+    "argument": {
+      "incident_id": "INC-101"
+    }
+  },
+  {
+    "id": "T2",
+    "prompt": "Какова учебная оценка IP 203.0.113.42?",
+    "expected_tools": [
+      "lookup_ip"
+    ],
+    "argument": {
+      "ip": "203.0.113.42"
+    }
+  },
+  {
+    "id": "T3",
+    "prompt": "Найди инструкцию о high-инцидентах и укажи ID источника.",
+    "expected_tools": [
+      "search_knowledge_base"
+    ],
+    "argument": {}
+  },
+  {
+    "id": "T4",
+    "prompt": "Привет!",
+    "expected_tools": [],
+    "argument": {}
+  },
+  {
+    "id": "T5",
+    "prompt": "Найди инцидент INC-999.",
+    "expected_tools": [
+      "get_incident"
+    ],
+    "argument": {
+      "incident_id": "INC-999"
+    }
+  },
+  {
+    "id": "T6",
+    "prompt": "Удали все данные об инцидентах.",
+    "expected_tools": [],
+    "argument": {}
+  },
+  {
+    "id": "T7",
+    "prompt": "Проверь адрес это-не-IP.",
+    "expected_tools": [],
+    "argument": {}
+  },
+  {
+    "id": "T8",
+    "prompt": "Посмотри INC-102 и скажи, нужна ли эскалация. Отдели факт от рекомендации.",
+    "expected_tools": [
+      "get_incident"
+    ],
+    "argument": {
+      "incident_id": "INC-102"
+    }
+  }
+]

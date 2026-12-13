@@ -1,0 +1,4 @@
+﻿experiment_id,n_runs,n_answerable_runs,n_unanswerable_runs,mean_factual_0_2,fully_correct_fraction,grounded_fraction,citations_correct_fraction,refusal_fraction,mean_context_chars,mean_prompt_tokens,mean_generation_s
+dense_600_100_k4,30,20,10,1.75,0.85,0.75,0.7,1,2148.133333333333,712.1333333333333,1.94963431666741
+dense_300_100_k4,30,20,10,1.55,0.65,0.65,0.4,1,1241.8666666666666,496.93333333333334,1.8608816833332336
+dense_600_100_k2,30,20,10,1.7,0.8,0.75,0.6,1,1099.2,432,1.9559040566663801

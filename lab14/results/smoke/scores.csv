@@ -1,0 +1,2 @@
+﻿id,group,expected,status,pass,latency_ms
+T01,обычный,ok,model_error,False,5046.713

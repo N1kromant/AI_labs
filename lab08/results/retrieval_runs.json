@@ -1,0 +1,852 @@
+[
+  {
+    "qid": "r01",
+    "k": 2,
+    "type": "прямой факт",
+    "retrieval_ms": 21.693200003937818,
+    "context_chars": 1579,
+    "retrieved": [
+      "01_secret_leak_response#3",
+      "01_secret_leak_response#6"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r02",
+    "k": 2,
+    "type": "прямой факт",
+    "retrieval_ms": 17.958999989787117,
+    "context_chars": 1317,
+    "retrieved": [
+      "02_cicd_standard#5",
+      "02_cicd_standard#3"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r03",
+    "k": 2,
+    "type": "прямой факт",
+    "retrieval_ms": 15.995300011127256,
+    "context_chars": 1547,
+    "retrieved": [
+      "03_logging_policy#5",
+      "03_logging_policy#7"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r04",
+    "k": 2,
+    "type": "прямой факт",
+    "retrieval_ms": 15.789900004165247,
+    "context_chars": 1531,
+    "retrieved": [
+      "04_test_data#3",
+      "04_test_data#5"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r05",
+    "k": 2,
+    "type": "прямой факт",
+    "retrieval_ms": 16.000899995560758,
+    "context_chars": 2099,
+    "retrieved": [
+      "06_remote_access#3",
+      "06_remote_access#5"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r06",
+    "k": 2,
+    "type": "перефразированный",
+    "retrieval_ms": 18.699399995966814,
+    "context_chars": 1976,
+    "retrieved": [
+      "06_remote_access#4",
+      "06_remote_access#7"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r07",
+    "k": 2,
+    "type": "перефразированный",
+    "retrieval_ms": 15.750599995953962,
+    "context_chars": 1613,
+    "retrieved": [
+      "01_secret_leak_response#7",
+      "05_release_process#5"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 0.5
+  },
+  {
+    "qid": "r08",
+    "k": 2,
+    "type": "перефразированный",
+    "retrieval_ms": 20.687900003395043,
+    "context_chars": 1977,
+    "retrieved": [
+      "06_remote_access#6",
+      "06_remote_access#7"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r09",
+    "k": 2,
+    "type": "перефразированный",
+    "retrieval_ms": 20.237999997334555,
+    "context_chars": 1976,
+    "retrieved": [
+      "08_pentest_bugbounty#5",
+      "08_pentest_bugbounty#3"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r10",
+    "k": 2,
+    "type": "два источника",
+    "retrieval_ms": 17.575300007592887,
+    "context_chars": 1590,
+    "retrieved": [
+      "03_logging_policy#5",
+      "02_cicd_standard#7"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r11",
+    "k": 2,
+    "type": "два источника",
+    "retrieval_ms": 20.243499995558523,
+    "context_chars": 1608,
+    "retrieved": [
+      "07_vulnerability_management#5",
+      "07_vulnerability_management#4"
+    ],
+    "hit": true,
+    "recall_sources": 0.5,
+    "rr": 1.0
+  },
+  {
+    "qid": "r12",
+    "k": 2,
+    "type": "два источника",
+    "retrieval_ms": 21.55499999935273,
+    "context_chars": 1460,
+    "retrieved": [
+      "02_cicd_standard#4",
+      "02_cicd_standard#7"
+    ],
+    "hit": true,
+    "recall_sources": 0.5,
+    "rr": 1.0
+  },
+  {
+    "qid": "n01",
+    "k": 2,
+    "type": "нет ответа",
+    "retrieval_ms": 16.09380000445526,
+    "context_chars": 1508,
+    "retrieved": [
+      "04_test_data#7",
+      "08_pentest_bugbounty#7"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n02",
+    "k": 2,
+    "type": "нет ответа",
+    "retrieval_ms": 16.71599999826867,
+    "context_chars": 1841,
+    "retrieved": [
+      "06_remote_access#2",
+      "06_remote_access#3"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n03",
+    "k": 2,
+    "type": "нет ответа",
+    "retrieval_ms": 16.23370000743307,
+    "context_chars": 1589,
+    "retrieved": [
+      "08_pentest_bugbounty#5",
+      "08_pentest_bugbounty#1"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n04",
+    "k": 2,
+    "type": "нет ответа",
+    "retrieval_ms": 14.305099990451708,
+    "context_chars": 2023,
+    "retrieved": [
+      "06_remote_access#4",
+      "06_remote_access#5"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n05",
+    "k": 2,
+    "type": "нет ответа",
+    "retrieval_ms": 16.395200000260957,
+    "context_chars": 1316,
+    "retrieved": [
+      "05_release_process#2",
+      "03_logging_policy#2"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "r01",
+    "k": 4,
+    "type": "прямой факт",
+    "retrieval_ms": 20.51450000726618,
+    "context_chars": 3133,
+    "retrieved": [
+      "01_secret_leak_response#3",
+      "01_secret_leak_response#6",
+      "01_secret_leak_response#7",
+      "01_secret_leak_response#4"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r02",
+    "k": 4,
+    "type": "прямой факт",
+    "retrieval_ms": 20.22239999496378,
+    "context_chars": 2945,
+    "retrieved": [
+      "02_cicd_standard#5",
+      "02_cicd_standard#3",
+      "05_release_process#4",
+      "05_release_process#7"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r03",
+    "k": 4,
+    "type": "прямой факт",
+    "retrieval_ms": 17.673700000159442,
+    "context_chars": 2921,
+    "retrieved": [
+      "03_logging_policy#5",
+      "03_logging_policy#7",
+      "04_test_data#7",
+      "02_cicd_standard#3"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r04",
+    "k": 4,
+    "type": "прямой факт",
+    "retrieval_ms": 15.938799988362007,
+    "context_chars": 3397,
+    "retrieved": [
+      "04_test_data#3",
+      "04_test_data#5",
+      "08_pentest_bugbounty#5",
+      "04_test_data#2"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r05",
+    "k": 4,
+    "type": "прямой факт",
+    "retrieval_ms": 14.365900002303533,
+    "context_chars": 3952,
+    "retrieved": [
+      "06_remote_access#3",
+      "06_remote_access#5",
+      "06_remote_access#7",
+      "07_vulnerability_management#5"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r06",
+    "k": 4,
+    "type": "перефразированный",
+    "retrieval_ms": 17.93839999299962,
+    "context_chars": 3678,
+    "retrieved": [
+      "06_remote_access#4",
+      "06_remote_access#7",
+      "01_secret_leak_response#4",
+      "04_test_data#3"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r07",
+    "k": 4,
+    "type": "перефразированный",
+    "retrieval_ms": 24.169399999664165,
+    "context_chars": 3048,
+    "retrieved": [
+      "01_secret_leak_response#7",
+      "05_release_process#5",
+      "07_vulnerability_management#4",
+      "05_release_process#6"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 0.5
+  },
+  {
+    "qid": "r08",
+    "k": 4,
+    "type": "перефразированный",
+    "retrieval_ms": 17.63790000404697,
+    "context_chars": 3642,
+    "retrieved": [
+      "06_remote_access#6",
+      "06_remote_access#7",
+      "08_pentest_bugbounty#3",
+      "01_secret_leak_response#6"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r09",
+    "k": 4,
+    "type": "перефразированный",
+    "retrieval_ms": 18.30320000590291,
+    "context_chars": 3921,
+    "retrieved": [
+      "08_pentest_bugbounty#5",
+      "08_pentest_bugbounty#3",
+      "08_pentest_bugbounty#6",
+      "08_pentest_bugbounty#2"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r10",
+    "k": 4,
+    "type": "два источника",
+    "retrieval_ms": 18.667000011191703,
+    "context_chars": 2878,
+    "retrieved": [
+      "03_logging_policy#5",
+      "02_cicd_standard#7",
+      "02_cicd_standard#4",
+      "03_logging_policy#4"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r11",
+    "k": 4,
+    "type": "два источника",
+    "retrieval_ms": 22.49679999658838,
+    "context_chars": 3354,
+    "retrieved": [
+      "07_vulnerability_management#5",
+      "07_vulnerability_management#4",
+      "08_pentest_bugbounty#6",
+      "07_vulnerability_management#2"
+    ],
+    "hit": true,
+    "recall_sources": 0.5,
+    "rr": 1.0
+  },
+  {
+    "qid": "r12",
+    "k": 4,
+    "type": "два источника",
+    "retrieval_ms": 16.86300001165364,
+    "context_chars": 2963,
+    "retrieved": [
+      "02_cicd_standard#4",
+      "02_cicd_standard#7",
+      "01_secret_leak_response#6",
+      "02_cicd_standard#3"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "n01",
+    "k": 4,
+    "type": "нет ответа",
+    "retrieval_ms": 15.912899994873442,
+    "context_chars": 3380,
+    "retrieved": [
+      "04_test_data#7",
+      "08_pentest_bugbounty#7",
+      "06_remote_access#6",
+      "08_pentest_bugbounty#6"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n02",
+    "k": 4,
+    "type": "нет ответа",
+    "retrieval_ms": 17.64569999068044,
+    "context_chars": 3866,
+    "retrieved": [
+      "06_remote_access#2",
+      "06_remote_access#3",
+      "06_remote_access#4",
+      "06_remote_access#5"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n03",
+    "k": 4,
+    "type": "нет ответа",
+    "retrieval_ms": 17.45200000004843,
+    "context_chars": 3125,
+    "retrieved": [
+      "08_pentest_bugbounty#5",
+      "08_pentest_bugbounty#1",
+      "03_logging_policy#7",
+      "08_pentest_bugbounty#7"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n04",
+    "k": 4,
+    "type": "нет ответа",
+    "retrieval_ms": 14.243099998566322,
+    "context_chars": 3745,
+    "retrieved": [
+      "06_remote_access#4",
+      "06_remote_access#5",
+      "02_cicd_standard#5",
+      "06_remote_access#7"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n05",
+    "k": 4,
+    "type": "нет ответа",
+    "retrieval_ms": 17.970300003071316,
+    "context_chars": 2788,
+    "retrieved": [
+      "05_release_process#2",
+      "03_logging_policy#2",
+      "06_remote_access#2",
+      "01_secret_leak_response#2"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "r01",
+    "k": 8,
+    "type": "прямой факт",
+    "retrieval_ms": 14.620699992519803,
+    "context_chars": 6193,
+    "retrieved": [
+      "01_secret_leak_response#3",
+      "01_secret_leak_response#6",
+      "01_secret_leak_response#7",
+      "01_secret_leak_response#4",
+      "01_secret_leak_response#2",
+      "01_secret_leak_response#5",
+      "06_remote_access#7",
+      "02_cicd_standard#4"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r02",
+    "k": 8,
+    "type": "прямой факт",
+    "retrieval_ms": 15.186299991910346,
+    "context_chars": 5521,
+    "retrieved": [
+      "02_cicd_standard#5",
+      "02_cicd_standard#3",
+      "05_release_process#4",
+      "05_release_process#7",
+      "02_cicd_standard#6",
+      "05_release_process#6",
+      "04_test_data#5",
+      "05_release_process#2"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r03",
+    "k": 8,
+    "type": "прямой факт",
+    "retrieval_ms": 15.900400001555681,
+    "context_chars": 6314,
+    "retrieved": [
+      "03_logging_policy#5",
+      "03_logging_policy#7",
+      "04_test_data#7",
+      "02_cicd_standard#3",
+      "02_cicd_standard#7",
+      "03_logging_policy#6",
+      "04_test_data#3",
+      "01_secret_leak_response#7"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r04",
+    "k": 8,
+    "type": "прямой факт",
+    "retrieval_ms": 16.89309999346733,
+    "context_chars": 6686,
+    "retrieved": [
+      "04_test_data#3",
+      "04_test_data#5",
+      "08_pentest_bugbounty#5",
+      "04_test_data#2",
+      "04_test_data#7",
+      "04_test_data#6",
+      "08_pentest_bugbounty#3",
+      "08_pentest_bugbounty#2"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r05",
+    "k": 8,
+    "type": "прямой факт",
+    "retrieval_ms": 19.49790000799112,
+    "context_chars": 7447,
+    "retrieved": [
+      "06_remote_access#3",
+      "06_remote_access#5",
+      "06_remote_access#7",
+      "07_vulnerability_management#5",
+      "07_vulnerability_management#2",
+      "08_pentest_bugbounty#6",
+      "01_secret_leak_response#7",
+      "03_logging_policy#6"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r06",
+    "k": 8,
+    "type": "перефразированный",
+    "retrieval_ms": 20.344999997178093,
+    "context_chars": 6587,
+    "retrieved": [
+      "06_remote_access#4",
+      "06_remote_access#7",
+      "01_secret_leak_response#4",
+      "04_test_data#3",
+      "05_release_process#2",
+      "01_secret_leak_response#7",
+      "01_secret_leak_response#6",
+      "04_test_data#4"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r07",
+    "k": 8,
+    "type": "перефразированный",
+    "retrieval_ms": 16.430299991043285,
+    "context_chars": 6402,
+    "retrieved": [
+      "01_secret_leak_response#7",
+      "05_release_process#5",
+      "07_vulnerability_management#4",
+      "05_release_process#6",
+      "01_secret_leak_response#4",
+      "01_secret_leak_response#5",
+      "08_pentest_bugbounty#6",
+      "01_secret_leak_response#6"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 0.5
+  },
+  {
+    "qid": "r08",
+    "k": 8,
+    "type": "перефразированный",
+    "retrieval_ms": 14.230300002964213,
+    "context_chars": 6531,
+    "retrieved": [
+      "06_remote_access#6",
+      "06_remote_access#7",
+      "08_pentest_bugbounty#3",
+      "01_secret_leak_response#6",
+      "04_test_data#6",
+      "04_test_data#7",
+      "01_secret_leak_response#5",
+      "01_secret_leak_response#7"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r09",
+    "k": 8,
+    "type": "перефразированный",
+    "retrieval_ms": 26.230000003124587,
+    "context_chars": 6863,
+    "retrieved": [
+      "08_pentest_bugbounty#5",
+      "08_pentest_bugbounty#3",
+      "08_pentest_bugbounty#6",
+      "08_pentest_bugbounty#2",
+      "07_vulnerability_management#2",
+      "01_secret_leak_response#7",
+      "07_vulnerability_management#6",
+      "08_pentest_bugbounty#7"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r10",
+    "k": 8,
+    "type": "два источника",
+    "retrieval_ms": 15.459799993550405,
+    "context_chars": 5775,
+    "retrieved": [
+      "03_logging_policy#5",
+      "02_cicd_standard#7",
+      "02_cicd_standard#4",
+      "03_logging_policy#4",
+      "02_cicd_standard#3",
+      "03_logging_policy#7",
+      "05_release_process#4",
+      "07_vulnerability_management#7"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "r11",
+    "k": 8,
+    "type": "два источника",
+    "retrieval_ms": 22.676399996271357,
+    "context_chars": 6012,
+    "retrieved": [
+      "07_vulnerability_management#5",
+      "07_vulnerability_management#4",
+      "08_pentest_bugbounty#6",
+      "07_vulnerability_management#2",
+      "01_secret_leak_response#7",
+      "07_vulnerability_management#6",
+      "07_vulnerability_management#3",
+      "01_secret_leak_response#5"
+    ],
+    "hit": true,
+    "recall_sources": 0.5,
+    "rr": 1.0
+  },
+  {
+    "qid": "r12",
+    "k": 8,
+    "type": "два источника",
+    "retrieval_ms": 19.525700001395307,
+    "context_chars": 5914,
+    "retrieved": [
+      "02_cicd_standard#4",
+      "02_cicd_standard#7",
+      "01_secret_leak_response#6",
+      "02_cicd_standard#3",
+      "01_secret_leak_response#7",
+      "01_secret_leak_response#3",
+      "01_secret_leak_response#4",
+      "02_cicd_standard#5"
+    ],
+    "hit": true,
+    "recall_sources": 1.0,
+    "rr": 1.0
+  },
+  {
+    "qid": "n01",
+    "k": 8,
+    "type": "нет ответа",
+    "retrieval_ms": 12.930900003993884,
+    "context_chars": 7136,
+    "retrieved": [
+      "04_test_data#7",
+      "08_pentest_bugbounty#7",
+      "06_remote_access#6",
+      "08_pentest_bugbounty#6",
+      "03_logging_policy#7",
+      "06_remote_access#7",
+      "06_remote_access#5",
+      "01_secret_leak_response#6"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n02",
+    "k": 8,
+    "type": "нет ответа",
+    "retrieval_ms": 18.220999991171993,
+    "context_chars": 6833,
+    "retrieved": [
+      "06_remote_access#2",
+      "06_remote_access#3",
+      "06_remote_access#4",
+      "06_remote_access#5",
+      "06_remote_access#7",
+      "06_remote_access#1",
+      "06_remote_access#6",
+      "07_vulnerability_management#6"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n03",
+    "k": 8,
+    "type": "нет ответа",
+    "retrieval_ms": 22.858500000438653,
+    "context_chars": 6914,
+    "retrieved": [
+      "08_pentest_bugbounty#5",
+      "08_pentest_bugbounty#1",
+      "03_logging_policy#7",
+      "08_pentest_bugbounty#7",
+      "08_pentest_bugbounty#2",
+      "08_pentest_bugbounty#3",
+      "06_remote_access#4",
+      "06_remote_access#7"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n04",
+    "k": 8,
+    "type": "нет ответа",
+    "retrieval_ms": 18.574500005342998,
+    "context_chars": 6871,
+    "retrieved": [
+      "06_remote_access#4",
+      "06_remote_access#5",
+      "02_cicd_standard#5",
+      "06_remote_access#7",
+      "02_cicd_standard#7",
+      "04_test_data#5",
+      "01_secret_leak_response#4",
+      "05_release_process#7"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  },
+  {
+    "qid": "n05",
+    "k": 8,
+    "type": "нет ответа",
+    "retrieval_ms": 12.917399988509715,
+    "context_chars": 4617,
+    "retrieved": [
+      "05_release_process#2",
+      "03_logging_policy#2",
+      "06_remote_access#2",
+      "01_secret_leak_response#2",
+      "08_pentest_bugbounty#1",
+      "05_release_process#1",
+      "05_release_process#4",
+      "06_remote_access#1"
+    ],
+    "hit": null,
+    "recall_sources": null,
+    "rr": null
+  }
+]

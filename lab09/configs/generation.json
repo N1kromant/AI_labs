@@ -1,0 +1,9 @@
+{
+  "configurations": ["dense_600_100_k4", "dense_300_100_k4", "dense_600_100_k2"],
+  "selection_rule": "All non-budget configs tie on document metrics. Small chunks chosen as joint-best with more granular context; k2 chosen as minimum-context compromise; not a claim of superiority on held-out data.",
+  "question_ids": ["q01","q02","q04","q05","q06","q09","q10","q11","q14","q15","q16","q17","q18","q19","q20"],
+  "repeats": 2,
+  "temperature": 0.1,
+  "max_tokens": 220,
+  "seeds": [1701,1702]
+}

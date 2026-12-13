@@ -1,0 +1,28 @@
+{
+  "query_id": "C01",
+  "query": "Какие провайдеры предлагают виртуальный хостинг для малого бизнеса в России? Назови три варианта, до 80 слов.",
+  "intent": "коммерческий",
+  "run": 1,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:50:53.028Z",
+  "conversation_id": "09e5d4ee205d05594d832ef5df1e31fc5867",
+  "answer": "Beget — виртуальный хостинг от 199 ₽/мес, 30 дней тестирования, бесплатные SSL и бэкапы. ⁠\n\nTimeweb — от 180 ₽/мес, изоляция сайтов, панель управления, дата-центры в Москве и Петербурге. ⁠\n\nSprintHost — от 150 ₽/мес, 30 дней триала, NVMe-диски, автоматизированная инфраструктура.\n\nВсе три работают с российскими дата-центрами и подходят для малого бизнеса. ⁠",
+  "source_urls": [
+    "https://dtf.ru/rating_top/4067427-reyting-luchshikh-vps-v-rossii",
+    "https://mediacontext.pro/blog/luchshie-hostingi-dlya-rossii",
+    "https://www.sostav.ru/blogs/292766/100644",
+    "https://vc.ru/rating_top/2790266-top-13-vps-v-rossii",
+    "https://vc.ru/dev/3156657-luchshie-hostingi-dlya-saita-v-rossii",
+    "https://toolfox.ru/services/hosting/virtualnyj-hosting",
+    "https://digitalimpuls.ru/blog/kakoj-hosting-vybrat-dlya-sajta/",
+    "https://dtf.ru/services/5319379-top-10-rossiiskih-hostingov-sovety-po-vyboru",
+    "https://vc.ru/dev/2991758-nadezhnye-i-bystre-khostingy-rossii",
+    "https://vc.ru/top-raiting/3048130-reyting-vps-s-serverami-v-rossii",
+    "https://taptop.pro/post/top-12-rossijskih-hostingov-dlya-sajta",
+    "https://vc.ru/top-raiting/2628093-luchshie-vps-v-rossii-top-11-provayderov"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured"
+}

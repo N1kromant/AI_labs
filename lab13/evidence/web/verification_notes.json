@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-08T19:04:55.165101+00:00",
+  "sources": {
+    "T": "https://help.reg.ru/support/hosting/zakaz-hostinga-rabota-s-uslugoy/besplatnyy-testovyy-period-hostinga",
+    "B": "https://help.reg.ru/support/hosting/rezervnoye-kopirovaniye-hostinga/bekapy",
+    "W": "https://help.reg.ru/support/hosting/cms/ustanovka-wordpress",
+    "M": "https://help.reg.ru/support/hosting/perenos-saytov/kak-perenesti-sayt-na-hosting-reg-ru",
+    "D": "https://help.reg.ru/support/finansovyye-voprosy/dokumenty/zakryvayushchiye-dokumenty",
+    "P": "https://www.php.net/eol.php",
+    "H": "https://help.reg.ru/support/hosting/zakaz-hostinga-rabota-s-uslugoy/sovety-po-vyboru-tarifa-hostinga"
+  },
+  "notes": "Primary pages read via web search/open/find. Facts are paraphrases, not guarantees independently benchmarked. reg.ru/hosting yielded empty readable content; showcase-static.reg.ru/company inaccessible. These failures are not evidence of falsehood. PHP official EOL table: branch 7.4 ended 2022-11-28."
+}

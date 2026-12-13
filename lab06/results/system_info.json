@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-12-08T18:44:03.390577+00:00",
+  "hardware": {
+    "os": "Windows 10 (10.0.26300)",
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+    "cores": 10,
+    "threads": 16,
+    "ram_gb": 31.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_gb": 8.0,
+    "gpu_driver": "566.07",
+    "disk_free_gb": 18.2,
+    "python": "3.10.11"
+  },
+  "lms_version": "CLI commit: 07b7252\n",
+  "actual_local_configuration": "\nIDENTIFIER      MODEL         STATUS        SIZE       CONTEXT    PARALLEL    DEVICE    TTL\nlab06-qwen4b    qwen3.5-4b    GENERATING    2.71 GB    103168     1           Local        \n\n",
+  "notes": [
+    "Existing LR5 five_prompts_qwen3.5-4b and benchmark/resource CSV/JSON preserved as supplied; no original timestamp in their schema.",
+    "New LR5 temperature and prototype runs 2026-12-08 UTC; actual context 93696, parallel4.",
+    "New LR6 local actual context 103168, parallel1 despite CLI context8192; record actual, not requested.",
+    "OpenAI SDK localhost diagnostic failure; explicit IPv4 works.",
+    "All logs synthetic, public IP replaced by RFC5737 documentation address."
+  ],
+  "observed_runtime_9b_after_lr6": {
+    "name": "llama.cpp-win-x86_64-nvidia-cuda12-avx2",
+    "version": "2.64.0",
+    "supported_formats": [
+      "gguf"
+    ]
+  }
+}

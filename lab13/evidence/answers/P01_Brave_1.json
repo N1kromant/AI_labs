@@ -1,0 +1,33 @@
+{
+  "query_id": "P01",
+  "query": "Сравни виртуальный хостинг, VPS и выделенный сервер для сайта малого бизнеса. Ответь кратко, до 80 слов.",
+  "intent": "сравнительный",
+  "run": 1,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:51:25.646Z",
+  "conversation_id": "09e5148e0b0a42416f5ae79130368891dfe3",
+  "answer": "\tВиртуальный хостинг\tVPS\tВыделенный сервер\nДля кого\tВизитки, блоги, лендинги\tМагазины, интеграции, 1С\tСтабильно высокая нагрузка, тяжёлые БД\nКонтроль\tМинимальный (панель)\tПолный (root)\tПолный + выбор железа\nЦена, ₽/мес\t150–800\t200–5 000\tот 6 000\n\nДля малого бизнеса с умеренным трафиком оптимален VPS: гарантированные ресурсы, гибкое масштабирование и цена в 3–5 раз ниже dedicated. ⁠",
+  "source_urls": [
+    "https://contell.ru/blog/vydelennyi-server-ili-vps/",
+    "https://german-web.org/virtualnyj-hosting-vps-ili-vydelennyj-server-chto-vybrat/",
+    "https://netrack.ru/articles/otlichiye-vydelennogo-servera-ot-virtualnogo",
+    "https://vc.ru/dev/3036775-sravnenie-vps-i-vydelennogo-servera",
+    "https://habr.com/ru/companies/ruvds/articles/1114328/",
+    "https://resize-web.ru/blog/vydelennyj-server-ili-vps-chto-luchshe/",
+    "https://adminvps.ru/blog/vps_or_dedicated_server/",
+    "https://experthosting.ru/vps-ili-vydelennyj-server-dlya-krupnogo-proekta/",
+    "https://ahost.kz/vydelennyy-server-ili-vps-chto-vybrat/",
+    "https://3s.info/glossary/vps/",
+    "https://shlyakov-web.ru/shared-hosting-vs-vps-chto-nuzhno-vashemu-sajtu/",
+    "https://tck.kz/articles/how-to-choose-hosting/",
+    "https://timeweb.com/ru/blog/authors/timeweb/articles/hosting-ili-vps/",
+    "https://www.up-im.ru/blog/chto-takoe-vps/",
+    "https://www.abc-labs.ru/blog/vybor-vps-dlya-raznykh-zadach-biznesa/",
+    "https://docs.pterohost.com/ru/vps-vs-vydelennyy-server"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured",
+  "capture_note": "Initial stale-node extraction discarded; original conversation re-read with visible DOM during QA before rate limit. No regenerated answer substituted."
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen3.5-4b",
+  "before_load": {
+    "ram_used_gb": 12.74,
+    "cpu_percent": 16.3,
+    "vram_used_gb": 1.69,
+    "gpu_util_percent": 35
+  },
+  "after_load_idle": {
+    "ram_used_gb": 15.98,
+    "cpu_percent": 50.7,
+    "vram_used_gb": 7.57,
+    "gpu_util_percent": 22
+  },
+  "during_generation_max": {
+    "ram_used_gb": 16.28,
+    "cpu_percent": 71.0,
+    "vram_used_gb": 7.57,
+    "gpu_util_percent": 96.0
+  },
+  "lms_ps": "\nIDENTIFIER    MODEL         STATUS    SIZE       CONTEXT    PARALLEL    DEVICE    TTL     \nqwen3.5-4b    qwen3.5-4b    IDLE      2.71 GB    93696      4           Local     60m / 1h\n\n"
+}

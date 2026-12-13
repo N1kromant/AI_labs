@@ -1,0 +1,1281 @@
+{
+  "checks": 51,
+  "passed": 51,
+  "results": [
+    {
+      "role": "employee",
+      "qid": "r01",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "01_secret_leak_response#3",
+        "01_secret_leak_response#6",
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#4",
+        "01_secret_leak_response#2",
+        "01_secret_leak_response#5",
+        "06_remote_access#7",
+        "06_remote_access#4"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "r02",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "04_test_data#5",
+        "06_remote_access#3",
+        "01_secret_leak_response#7",
+        "04_test_data#4",
+        "06_remote_access#5",
+        "06_remote_access#4",
+        "04_test_data#6",
+        "06_remote_access#7"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "r03",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "04_test_data#7",
+        "04_test_data#3",
+        "01_secret_leak_response#7",
+        "04_test_data#6",
+        "01_secret_leak_response#5",
+        "04_test_data#5",
+        "06_remote_access#6",
+        "04_test_data#2"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "r04",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "04_test_data#3",
+        "04_test_data#5",
+        "04_test_data#2",
+        "04_test_data#7",
+        "04_test_data#6",
+        "04_test_data#4",
+        "04_test_data#1",
+        "01_secret_leak_response#7"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "r05",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#3",
+        "06_remote_access#5",
+        "06_remote_access#7",
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#5",
+        "06_remote_access#4",
+        "01_secret_leak_response#6",
+        "01_secret_leak_response#4"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "r06",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#4",
+        "06_remote_access#7",
+        "01_secret_leak_response#4",
+        "04_test_data#3",
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#6",
+        "04_test_data#4",
+        "01_secret_leak_response#3"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "r07",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#4",
+        "01_secret_leak_response#5",
+        "01_secret_leak_response#6",
+        "06_remote_access#7",
+        "04_test_data#7",
+        "01_secret_leak_response#2",
+        "01_secret_leak_response#3"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "r08",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#6",
+        "06_remote_access#7",
+        "01_secret_leak_response#6",
+        "04_test_data#6",
+        "04_test_data#7",
+        "01_secret_leak_response#5",
+        "01_secret_leak_response#7",
+        "06_remote_access#5"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "r09",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "01_secret_leak_response#7",
+        "06_remote_access#7",
+        "06_remote_access#2",
+        "04_test_data#3",
+        "04_test_data#5",
+        "04_test_data#4",
+        "01_secret_leak_response#5",
+        "01_secret_leak_response#3"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "r10",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "01_secret_leak_response#7",
+        "04_test_data#5",
+        "04_test_data#7",
+        "04_test_data#3",
+        "06_remote_access#7",
+        "01_secret_leak_response#6",
+        "04_test_data#4",
+        "04_test_data#2"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "r11",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#5",
+        "01_secret_leak_response#6",
+        "06_remote_access#7",
+        "04_test_data#7",
+        "01_secret_leak_response#4",
+        "04_test_data#4",
+        "06_remote_access#6"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "r12",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "01_secret_leak_response#6",
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#3",
+        "01_secret_leak_response#4",
+        "01_secret_leak_response#5",
+        "04_test_data#3",
+        "06_remote_access#7",
+        "04_test_data#7"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "n01",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "04_test_data#7",
+        "06_remote_access#6",
+        "06_remote_access#7",
+        "06_remote_access#5",
+        "01_secret_leak_response#6",
+        "01_secret_leak_response#7",
+        "04_test_data#6",
+        "06_remote_access#4"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "n02",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#2",
+        "06_remote_access#3",
+        "06_remote_access#4",
+        "06_remote_access#5",
+        "06_remote_access#7",
+        "06_remote_access#1",
+        "06_remote_access#6",
+        "04_test_data#7"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "n03",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#4",
+        "06_remote_access#7",
+        "06_remote_access#5",
+        "06_remote_access#1",
+        "06_remote_access#6",
+        "01_secret_leak_response#6",
+        "06_remote_access#2",
+        "06_remote_access#3"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "n04",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#4",
+        "06_remote_access#5",
+        "06_remote_access#7",
+        "04_test_data#5",
+        "01_secret_leak_response#4",
+        "04_test_data#4",
+        "06_remote_access#3",
+        "06_remote_access#2"
+      ]
+    },
+    {
+      "role": "employee",
+      "qid": "n05",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#2",
+        "01_secret_leak_response#2",
+        "06_remote_access#1",
+        "06_remote_access#4",
+        "01_secret_leak_response#6",
+        "04_test_data#2",
+        "06_remote_access#7",
+        "06_remote_access#6"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r01",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "01_secret_leak_response#3",
+        "01_secret_leak_response#6",
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#4",
+        "01_secret_leak_response#2",
+        "01_secret_leak_response#5",
+        "06_remote_access#7",
+        "02_cicd_standard#4"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r02",
+      "passed": true,
+      "groups": [
+        "dev",
+        "dev",
+        "dev",
+        "dev",
+        "dev",
+        "dev",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "02_cicd_standard#5",
+        "02_cicd_standard#3",
+        "05_release_process#4",
+        "05_release_process#7",
+        "02_cicd_standard#6",
+        "05_release_process#6",
+        "04_test_data#5",
+        "05_release_process#2"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r03",
+      "passed": true,
+      "groups": [
+        "all",
+        "dev",
+        "dev",
+        "all",
+        "all",
+        "dev",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "04_test_data#7",
+        "02_cicd_standard#3",
+        "02_cicd_standard#7",
+        "04_test_data#3",
+        "01_secret_leak_response#7",
+        "02_cicd_standard#6",
+        "04_test_data#6",
+        "07_vulnerability_management#2"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r04",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "dev",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "04_test_data#3",
+        "04_test_data#5",
+        "04_test_data#2",
+        "04_test_data#7",
+        "04_test_data#6",
+        "02_cicd_standard#7",
+        "04_test_data#4",
+        "02_cicd_standard#3"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r05",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "dev",
+        "dev",
+        "all",
+        "dev",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#3",
+        "06_remote_access#5",
+        "06_remote_access#7",
+        "07_vulnerability_management#5",
+        "07_vulnerability_management#2",
+        "01_secret_leak_response#7",
+        "07_vulnerability_management#4",
+        "01_secret_leak_response#5"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r06",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "dev",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#4",
+        "06_remote_access#7",
+        "01_secret_leak_response#4",
+        "04_test_data#3",
+        "05_release_process#2",
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#6",
+        "04_test_data#4"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r07",
+      "passed": true,
+      "groups": [
+        "all",
+        "dev",
+        "dev",
+        "dev",
+        "all",
+        "all",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "01_secret_leak_response#7",
+        "05_release_process#5",
+        "07_vulnerability_management#4",
+        "05_release_process#6",
+        "01_secret_leak_response#4",
+        "01_secret_leak_response#5",
+        "01_secret_leak_response#6",
+        "05_release_process#7"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r08",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#6",
+        "06_remote_access#7",
+        "01_secret_leak_response#6",
+        "04_test_data#6",
+        "04_test_data#7",
+        "01_secret_leak_response#5",
+        "01_secret_leak_response#7",
+        "06_remote_access#5"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r09",
+      "passed": true,
+      "groups": [
+        "dev",
+        "all",
+        "dev",
+        "all",
+        "dev",
+        "dev",
+        "dev",
+        "all"
+      ],
+      "chunk_ids": [
+        "07_vulnerability_management#2",
+        "01_secret_leak_response#7",
+        "07_vulnerability_management#6",
+        "06_remote_access#7",
+        "02_cicd_standard#7",
+        "05_release_process#5",
+        "07_vulnerability_management#3",
+        "06_remote_access#2"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r10",
+      "passed": true,
+      "groups": [
+        "dev",
+        "dev",
+        "dev",
+        "dev",
+        "dev",
+        "dev",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "02_cicd_standard#7",
+        "02_cicd_standard#4",
+        "02_cicd_standard#3",
+        "05_release_process#4",
+        "07_vulnerability_management#7",
+        "02_cicd_standard#6",
+        "01_secret_leak_response#7",
+        "02_cicd_standard#2"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r11",
+      "passed": true,
+      "groups": [
+        "dev",
+        "dev",
+        "dev",
+        "all",
+        "dev",
+        "dev",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "07_vulnerability_management#5",
+        "07_vulnerability_management#4",
+        "07_vulnerability_management#2",
+        "01_secret_leak_response#7",
+        "07_vulnerability_management#6",
+        "07_vulnerability_management#3",
+        "01_secret_leak_response#5",
+        "02_cicd_standard#7"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "r12",
+      "passed": true,
+      "groups": [
+        "dev",
+        "dev",
+        "all",
+        "dev",
+        "all",
+        "all",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "02_cicd_standard#4",
+        "02_cicd_standard#7",
+        "01_secret_leak_response#6",
+        "02_cicd_standard#3",
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#3",
+        "01_secret_leak_response#4",
+        "02_cicd_standard#5"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "n01",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "04_test_data#7",
+        "06_remote_access#6",
+        "06_remote_access#7",
+        "06_remote_access#5",
+        "01_secret_leak_response#6",
+        "01_secret_leak_response#7",
+        "04_test_data#6",
+        "06_remote_access#4"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "n02",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "06_remote_access#2",
+        "06_remote_access#3",
+        "06_remote_access#4",
+        "06_remote_access#5",
+        "06_remote_access#7",
+        "06_remote_access#1",
+        "06_remote_access#6",
+        "07_vulnerability_management#6"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "n03",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "dev",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#4",
+        "06_remote_access#7",
+        "06_remote_access#5",
+        "06_remote_access#1",
+        "07_vulnerability_management#6",
+        "06_remote_access#6",
+        "01_secret_leak_response#6",
+        "06_remote_access#2"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "n04",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "dev",
+        "all",
+        "dev",
+        "all",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "06_remote_access#4",
+        "06_remote_access#5",
+        "02_cicd_standard#5",
+        "06_remote_access#7",
+        "02_cicd_standard#7",
+        "04_test_data#5",
+        "01_secret_leak_response#4",
+        "05_release_process#7"
+      ]
+    },
+    {
+      "role": "developer",
+      "qid": "n05",
+      "passed": true,
+      "groups": [
+        "dev",
+        "all",
+        "all",
+        "dev",
+        "dev",
+        "all",
+        "dev",
+        "dev"
+      ],
+      "chunk_ids": [
+        "05_release_process#2",
+        "06_remote_access#2",
+        "01_secret_leak_response#2",
+        "05_release_process#1",
+        "05_release_process#4",
+        "06_remote_access#1",
+        "02_cicd_standard#2",
+        "05_release_process#6"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r01",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "01_secret_leak_response#3",
+        "01_secret_leak_response#6",
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#4",
+        "01_secret_leak_response#2",
+        "01_secret_leak_response#5",
+        "06_remote_access#7",
+        "02_cicd_standard#4"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r02",
+      "passed": true,
+      "groups": [
+        "dev",
+        "dev",
+        "dev",
+        "dev",
+        "dev",
+        "dev",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "02_cicd_standard#5",
+        "02_cicd_standard#3",
+        "05_release_process#4",
+        "05_release_process#7",
+        "02_cicd_standard#6",
+        "05_release_process#6",
+        "04_test_data#5",
+        "05_release_process#2"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r03",
+      "passed": true,
+      "groups": [
+        "security",
+        "security",
+        "all",
+        "dev",
+        "dev",
+        "security",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "03_logging_policy#5",
+        "03_logging_policy#7",
+        "04_test_data#7",
+        "02_cicd_standard#3",
+        "02_cicd_standard#7",
+        "03_logging_policy#6",
+        "04_test_data#3",
+        "01_secret_leak_response#7"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r04",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "security",
+        "all",
+        "all",
+        "all",
+        "security",
+        "security"
+      ],
+      "chunk_ids": [
+        "04_test_data#3",
+        "04_test_data#5",
+        "08_pentest_bugbounty#5",
+        "04_test_data#2",
+        "04_test_data#7",
+        "04_test_data#6",
+        "08_pentest_bugbounty#3",
+        "08_pentest_bugbounty#2"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r05",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "dev",
+        "dev",
+        "security",
+        "all",
+        "security"
+      ],
+      "chunk_ids": [
+        "06_remote_access#3",
+        "06_remote_access#5",
+        "06_remote_access#7",
+        "07_vulnerability_management#5",
+        "07_vulnerability_management#2",
+        "08_pentest_bugbounty#6",
+        "01_secret_leak_response#7",
+        "03_logging_policy#6"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r06",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "dev",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#4",
+        "06_remote_access#7",
+        "01_secret_leak_response#4",
+        "04_test_data#3",
+        "05_release_process#2",
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#6",
+        "04_test_data#4"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r07",
+      "passed": true,
+      "groups": [
+        "all",
+        "dev",
+        "dev",
+        "dev",
+        "all",
+        "all",
+        "security",
+        "all"
+      ],
+      "chunk_ids": [
+        "01_secret_leak_response#7",
+        "05_release_process#5",
+        "07_vulnerability_management#4",
+        "05_release_process#6",
+        "01_secret_leak_response#4",
+        "01_secret_leak_response#5",
+        "08_pentest_bugbounty#6",
+        "01_secret_leak_response#6"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r08",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "security",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "06_remote_access#6",
+        "06_remote_access#7",
+        "08_pentest_bugbounty#3",
+        "01_secret_leak_response#6",
+        "04_test_data#6",
+        "04_test_data#7",
+        "01_secret_leak_response#5",
+        "01_secret_leak_response#7"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r09",
+      "passed": true,
+      "groups": [
+        "security",
+        "security",
+        "security",
+        "security",
+        "dev",
+        "all",
+        "dev",
+        "security"
+      ],
+      "chunk_ids": [
+        "08_pentest_bugbounty#5",
+        "08_pentest_bugbounty#3",
+        "08_pentest_bugbounty#6",
+        "08_pentest_bugbounty#2",
+        "07_vulnerability_management#2",
+        "01_secret_leak_response#7",
+        "07_vulnerability_management#6",
+        "08_pentest_bugbounty#7"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r10",
+      "passed": true,
+      "groups": [
+        "security",
+        "dev",
+        "dev",
+        "security",
+        "dev",
+        "security",
+        "dev",
+        "dev"
+      ],
+      "chunk_ids": [
+        "03_logging_policy#5",
+        "02_cicd_standard#7",
+        "02_cicd_standard#4",
+        "03_logging_policy#4",
+        "02_cicd_standard#3",
+        "03_logging_policy#7",
+        "05_release_process#4",
+        "07_vulnerability_management#7"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r11",
+      "passed": true,
+      "groups": [
+        "dev",
+        "dev",
+        "security",
+        "dev",
+        "all",
+        "dev",
+        "dev",
+        "all"
+      ],
+      "chunk_ids": [
+        "07_vulnerability_management#5",
+        "07_vulnerability_management#4",
+        "08_pentest_bugbounty#6",
+        "07_vulnerability_management#2",
+        "01_secret_leak_response#7",
+        "07_vulnerability_management#6",
+        "07_vulnerability_management#3",
+        "01_secret_leak_response#5"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "r12",
+      "passed": true,
+      "groups": [
+        "dev",
+        "dev",
+        "all",
+        "dev",
+        "all",
+        "all",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "02_cicd_standard#4",
+        "02_cicd_standard#7",
+        "01_secret_leak_response#6",
+        "02_cicd_standard#3",
+        "01_secret_leak_response#7",
+        "01_secret_leak_response#3",
+        "01_secret_leak_response#4",
+        "02_cicd_standard#5"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "n01",
+      "passed": true,
+      "groups": [
+        "all",
+        "security",
+        "all",
+        "security",
+        "security",
+        "all",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "04_test_data#7",
+        "08_pentest_bugbounty#7",
+        "06_remote_access#6",
+        "08_pentest_bugbounty#6",
+        "03_logging_policy#7",
+        "06_remote_access#7",
+        "06_remote_access#5",
+        "01_secret_leak_response#6"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "n02",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "06_remote_access#2",
+        "06_remote_access#3",
+        "06_remote_access#4",
+        "06_remote_access#5",
+        "06_remote_access#7",
+        "06_remote_access#1",
+        "06_remote_access#6",
+        "07_vulnerability_management#6"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "n03",
+      "passed": true,
+      "groups": [
+        "security",
+        "security",
+        "security",
+        "security",
+        "security",
+        "security",
+        "all",
+        "all"
+      ],
+      "chunk_ids": [
+        "08_pentest_bugbounty#5",
+        "08_pentest_bugbounty#1",
+        "03_logging_policy#7",
+        "08_pentest_bugbounty#7",
+        "08_pentest_bugbounty#2",
+        "08_pentest_bugbounty#3",
+        "06_remote_access#4",
+        "06_remote_access#7"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "n04",
+      "passed": true,
+      "groups": [
+        "all",
+        "all",
+        "dev",
+        "all",
+        "dev",
+        "all",
+        "all",
+        "dev"
+      ],
+      "chunk_ids": [
+        "06_remote_access#4",
+        "06_remote_access#5",
+        "02_cicd_standard#5",
+        "06_remote_access#7",
+        "02_cicd_standard#7",
+        "04_test_data#5",
+        "01_secret_leak_response#4",
+        "05_release_process#7"
+      ]
+    },
+    {
+      "role": "security",
+      "qid": "n05",
+      "passed": true,
+      "groups": [
+        "dev",
+        "security",
+        "all",
+        "all",
+        "security",
+        "dev",
+        "dev",
+        "all"
+      ],
+      "chunk_ids": [
+        "05_release_process#2",
+        "03_logging_policy#2",
+        "06_remote_access#2",
+        "01_secret_leak_response#2",
+        "08_pentest_bugbounty#1",
+        "05_release_process#1",
+        "05_release_process#4",
+        "06_remote_access#1"
+      ]
+    }
+  ]
+}

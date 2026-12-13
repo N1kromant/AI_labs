@@ -1,0 +1,32 @@
+{
+  "query_id": "R01",
+  "query": "Как проверить надёжность хостинг-провайдера до переноса корпоративного сайта? Ответь кратко, до 80 слов.",
+  "intent": "риски и доверие",
+  "run": 1,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:53:02.122Z",
+  "conversation_id": "09e5936a3a7b942778cb67b9e098dd62bbf4",
+  "answer": "Проверьте: SLA с гарантией аптайма ≥99,9% и компенсациями; независимый мониторинг (UptimeRobot, Pingdom) и сторонние отзывы; тестовый период с развёрнутой копией сайта и нагрузочным тестом; режим поддержки (ответ на тестовые тикеты, эскалация, 24/7); резервные копии (частота, хранение, тест восстановления); лимиты тарифа (CPU, RAM, I/O, процессы) и возможность масштабирования; DNS/почтовые записи (MX, SPF, DKIM) и совместимость версий PHP/БД. ⁠",
+  "source_urls": [
+    "https://www.vigortrade.ru/kak-biznesu-proverity-hosting-do-perenosa-sayta-otzv-dns-i-realyny-provayder.html",
+    "https://impossible-studio.com/hostingi/kak-proverit-stabilnost-hostinga-do-perenosa-sajta/",
+    "https://german-web.org/kak-vybrat-i-proverit-hosting-dlya-kommercheskogo-sajta-pered-pereezdom/",
+    "https://german-web.org/kak-vybrat-proverit-hosting-pered-pereezdom/",
+    "https://adminvps.ru/blog/kak-proverit-nadezhnost-hostinga/",
+    "https://stimylrosta.com.ua/instrumenty-vebmastera/osnovnye-priznaki-kachestvennogo-khostinga",
+    "https://hostingi.org/kakoj-hosting-nuzhen-kazhdomu-kak-proverit-nadyozhnost-hosting-provajdera/",
+    "https://textlog.ru/5-sovetov-po-viboru-xostinga-dlya-vashego-sajta/",
+    "https://hostingi.org/kak-ponyat-chto-pora-menyat-hosting/",
+    "https://bhutopiatravel.com/blog/nadyozhnyj-i-dostupnyj-veb-hosting-2026-kak-vybrat-bez-pereplat/",
+    "https://hostingi.org/hosting-s-besplatnym-perenosom-sajta-chto-sdelaet-provajder-i-chto-nuzhno-proverit-samomu/",
+    "https://hostingi.org/kak-proverit-hosting-pered-oplatoj/",
+    "https://www.websmi.by/2026/07/hstq-i-otzyvy-o-hostinge-chto-proverit-do-oplaty/",
+    "https://bhutopiatravel.com/blog/menyat-khostingprovajdera-pora-kogda-servis-meshaet-rostu/",
+    "https://hostingi.org/tehnicheskaya-podderzhka-hostinga-kak-proverit-ee-do-pokupki/",
+    "https://vashgolos.net/news/88349"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured"
+}

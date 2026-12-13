@@ -1,0 +1,39 @@
+{
+ "os": "Windows 10 (10.0.26200)",
+ "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+ "cores": 10,
+ "threads": 16,
+ "ram_gb": 31.6,
+ "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+ "vram_gb": 8.0,
+ "gpu_driver": "566.07",
+ "disk_free_gb": 43.9,
+ "python": "3.10.11"
+}
+первый (с загрузкой) 14.939 c 60.61511898930007 ток/с
+повторный 12.495 c 59.467174119885826 ток/с
+повторный 12.621 c 57.3929826874403 ток/с
+повторный 12.427 c 58.37930663121675 ток/с
+повторный 12.641 c 57.37370385954534 ток/с
+Traceback (most recent call last):
+  File "[папка пользователя]\Nextcloud\code\neuro-labs\lab05\src\run_lab.py", line 105, in <module>
+    globals()[f"stage_{stage}"](model)
+  File "[папка пользователя]\Nextcloud\code\neuro-labs\lab05\src\run_lab.py", line 83, in stage_bench
+    save(f"resources_{tag(model)}.json", {
+  File "[папка пользователя]\Nextcloud\code\neuro-labs\lab05\src\run_lab.py", line 36, in save
+    (RES / name).write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
+  File "[папка пользователя]\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "[папка пользователя]\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "[папка пользователя]\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "[папка пользователя]\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "[папка пользователя]\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "[папка пользователя]\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "[папка пользователя]\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

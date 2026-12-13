@@ -1,0 +1,132 @@
+[
+  {
+    "experiment_id": "dense_300_100_k4",
+    "chunk_size_chars": 300,
+    "overlap_chars": 100,
+    "top_k": 4,
+    "search_mode": "dense",
+    "candidate_n": 12,
+    "context_budget_chars": 12000,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "dense_600_100_k4",
+    "chunk_size_chars": 600,
+    "overlap_chars": 100,
+    "top_k": 4,
+    "search_mode": "dense",
+    "candidate_n": 12,
+    "context_budget_chars": 12000,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "dense_1200_100_k4",
+    "chunk_size_chars": 1200,
+    "overlap_chars": 100,
+    "top_k": 4,
+    "search_mode": "dense",
+    "candidate_n": 12,
+    "context_budget_chars": 12000,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "dense_600_0_k4",
+    "chunk_size_chars": 600,
+    "overlap_chars": 0,
+    "top_k": 4,
+    "search_mode": "dense",
+    "candidate_n": 12,
+    "context_budget_chars": 12000,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "dense_600_200_k4",
+    "chunk_size_chars": 600,
+    "overlap_chars": 200,
+    "top_k": 4,
+    "search_mode": "dense",
+    "candidate_n": 12,
+    "context_budget_chars": 12000,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "dense_600_100_k2",
+    "chunk_size_chars": 600,
+    "overlap_chars": 100,
+    "top_k": 2,
+    "search_mode": "dense",
+    "candidate_n": 12,
+    "context_budget_chars": 12000,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "dense_600_100_k8",
+    "chunk_size_chars": 600,
+    "overlap_chars": 100,
+    "top_k": 8,
+    "search_mode": "dense",
+    "candidate_n": 12,
+    "context_budget_chars": 12000,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "lexical_600_100_k4",
+    "chunk_size_chars": 600,
+    "overlap_chars": 100,
+    "top_k": 4,
+    "search_mode": "lexical",
+    "candidate_n": 12,
+    "context_budget_chars": 12000,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "hybrid_600_100_k4",
+    "chunk_size_chars": 600,
+    "overlap_chars": 100,
+    "top_k": 4,
+    "search_mode": "hybrid",
+    "candidate_n": 12,
+    "context_budget_chars": 12000,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "rerank_600_100_k4",
+    "chunk_size_chars": 600,
+    "overlap_chars": 100,
+    "top_k": 4,
+    "search_mode": "rerank",
+    "candidate_n": 12,
+    "context_budget_chars": 12000,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "budget_dense_300",
+    "chunk_size_chars": 300,
+    "overlap_chars": 100,
+    "top_k": 8,
+    "search_mode": "dense",
+    "candidate_n": 12,
+    "context_budget_chars": 1300,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "budget_dense_600",
+    "chunk_size_chars": 600,
+    "overlap_chars": 100,
+    "top_k": 8,
+    "search_mode": "dense",
+    "candidate_n": 12,
+    "context_budget_chars": 1300,
+    "prompt_version": "rag9-v1"
+  },
+  {
+    "experiment_id": "budget_dense_1200",
+    "chunk_size_chars": 1200,
+    "overlap_chars": 100,
+    "top_k": 8,
+    "search_mode": "dense",
+    "candidate_n": 12,
+    "context_budget_chars": 1300,
+    "prompt_version": "rag9-v1"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "query_id": "P02",
+  "query": "Чем отличаются предложения крупных российских провайдеров виртуального хостинга? Приведи три примера, до 80 слов.",
+  "intent": "сравнительный",
+  "run": 1,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:51:56.598Z",
+  "conversation_id": "09e59a8dec48eb074d796a0de76933fbca9c",
+  "answer": "Ключевые отличия — объём ресурсов, тестовый период и бонусы:\n\nBeget: 5 сайтов, 12 ГБ NVMe, неограниченные БД и домены, 30 дней бесплатно, есть бесплатный тариф (1 сайт, 1 ГБ). ⁠\n\nTimeweb: 2 сайта, 15 ГБ NVMe, ежедневные бэкапы (хранение 30 дней), 10 дней теста. ⁠\n\nREG.RU: 7 сайтов, 26 ГБ SSD, 30 резервных копий, DDoS-защита, тестового периода нет. ⁠",
+  "source_urls": [
+    "https://habr.com/ru/articles/1045690/",
+    "https://hostingi.org/hosting-dlya-sajta-v-2027-godu-chto-predlagayut-rossijskie-provajdery/",
+    "https://www.it-world.ru/it-news/lao6h2e7nlwgkcogs8ss4swssg4gkgc.html",
+    "https://vc.ru/top_obzor/3157619-luchshie-rossiyskie-vps-i-vds-provaydery",
+    "https://fittin.ru/blog/vps-vds-hosting-v-rossii",
+    "https://habr.com/ru/articles/1061264/",
+    "https://vc.ru/top-raiting/3125686-virtualnyj-hosting-otlichie-ot-vps-i-luchshie-tarify",
+    "https://webask.io/blog/hosting-dlya-sayta",
+    "https://soltyk.ru/hostings",
+    "https://easylinklife.com/",
+    "https://vakas.ru/articles/rejting-hostingov-rossii/",
+    "https://vc.ru/rating_top/2916922-luchshie-vps-i-vds-provajdery-s-prozrachnoy-stoimostyu",
+    "https://vc.ru/rating_top/2917489-luchshie-vps-provaideri-v-rossii"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured",
+  "capture_note": "Initial stale-node extraction discarded; original conversation re-read with visible DOM during QA before rate limit. No regenerated answer substituted."
+}

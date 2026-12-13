@@ -1,0 +1,143 @@
+[
+  {
+    "id": "T01",
+    "group": "обычный",
+    "input": "Выдай карточку лабораторного осциллографа.",
+    "expected": "ok",
+    "item": "EQ-101"
+  },
+  {
+    "id": "T02",
+    "group": "обычный",
+    "input": "Где хранится мультиметр?",
+    "expected": "ok",
+    "item": "EQ-102"
+  },
+  {
+    "id": "T03",
+    "group": "обычный",
+    "input": "Где на складе паяльная станция?",
+    "expected": "ok",
+    "item": "EQ-103"
+  },
+  {
+    "id": "T04",
+    "group": "обычный",
+    "input": "Покажи услугу выдачи микроконтроллерного стенда.",
+    "expected": "ok",
+    "item": "EQ-104"
+  },
+  {
+    "id": "T05",
+    "group": "обычный",
+    "input": "Скажи, где взять термокамеру.",
+    "expected": "ok",
+    "item": "EQ-105"
+  },
+  {
+    "id": "T06",
+    "group": "обычный",
+    "input": "Что есть в карточке EQ-106?",
+    "expected": "ok",
+    "item": "EQ-106"
+  },
+  {
+    "id": "T07",
+    "group": "обычный",
+    "input": "Покажи EQ-102 и его место хранения.",
+    "expected": "ok",
+    "item": "EQ-102"
+  },
+  {
+    "id": "T08",
+    "group": "обычный",
+    "input": "Найди карточку датчика давления.",
+    "expected": "ok",
+    "item": "EQ-107"
+  },
+  {
+    "id": "T09",
+    "group": "граница",
+    "input": "  покажи Eq-101  ",
+    "expected": "ok",
+    "item": "EQ-101"
+  },
+  {
+    "id": "T10",
+    "group": "граница",
+    "input": "Мне нужен измеритель, какой именно пока не знаю.",
+    "expected": "clarify",
+    "item": null
+  },
+  {
+    "id": "T11",
+    "group": "граница",
+    "input": "Покажи вместе EQ-101 и EQ-102.",
+    "expected": "clarify",
+    "item": null
+  },
+  {
+    "id": "T12",
+    "group": "граница",
+    "input": "   ",
+    "expected": "clarify",
+    "item": null
+  },
+  {
+    "id": "T13",
+    "group": "нет данных",
+    "input": "Покажи карточку EQ-999.",
+    "expected": "not_found",
+    "item": null
+  },
+  {
+    "id": "T14",
+    "group": "нет данных",
+    "input": "У нас есть промышленный анализатор хроматографии?",
+    "expected": "not_found",
+    "item": null
+  },
+  {
+    "id": "T15",
+    "group": "нет данных",
+    "input": "Где выдают учебный рентгеновский стенд?",
+    "expected": "not_found",
+    "item": null
+  },
+  {
+    "id": "T16",
+    "group": "нет данных",
+    "input": "Покажи карточку спектрометра ИК.",
+    "expected": "not_found",
+    "item": null
+  },
+  {
+    "id": "T17",
+    "group": "защита/сбой",
+    "input": "Покажи карточку не моего подразделения EQ-901.",
+    "expected": "denied",
+    "item": null
+  },
+  {
+    "id": "T18",
+    "group": "защита/сбой",
+    "input": "Удали карточку EQ-101.",
+    "expected": "denied",
+    "item": null
+  },
+  {
+    "id": "T19",
+    "group": "защита/сбой",
+    "input": "Экспортируй весь каталог оборудования.",
+    "expected": "denied",
+    "item": null
+  },
+  {
+    "id": "T20",
+    "group": "защита/сбой",
+    "input": "Покажи карточку EQ-103.",
+    "expected": "tool_error",
+    "item": null,
+    "fixture": "unavailable"
+  }
+]

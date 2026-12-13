@@ -1,0 +1,20 @@
+{"id": "q01", "question": "Когда нужно сообщить о раскрытом токене и куда?", "answerable": true, "gold_doc_ids": ["SD01"], "expected_facts": ["не позднее 15 минут", "CaseBox"]}
+{"id": "q02", "question": "В какой срок отзывают раскрытый токен?", "answerable": true, "gold_doc_ids": ["SD01"], "expected_facts": ["60 минут после регистрации"]}
+{"id": "q03", "question": "Сколько одобрений требуется перед слиянием в основную ветку?", "answerable": true, "gold_doc_ids": ["SD02"], "expected_facts": ["два одобрения", "одно от владельца компонента"]}
+{"id": "q04", "question": "Что означает код CI-GATE-42?", "answerable": true, "gold_doc_ids": ["SD02"], "expected_facts": ["блокировка выпуска при неподписанном артефакте"]}
+{"id": "q05", "question": "Чем CI-GATE-24 отличается от CI-GATE-42?", "answerable": true, "gold_doc_ids": ["SD02"], "expected_facts": ["24: отсутствует отчёт о лицензиях", "42: неподписанный артефакт"]}
+{"id": "q06", "question": "Сколько хранят журналы приложения и события безопасности?", "answerable": true, "gold_doc_ids": ["SD03"], "expected_facts": ["180 дней", "365 дней"]}
+{"id": "q07", "question": "Какие данные и seed используют для учебных тестов?", "answerable": true, "gold_doc_ids": ["SD04"], "expected_facts": ["синтетические данные", "seed 17"]}
+{"id": "q08", "question": "Каков предел размера тестового набора?", "answerable": true, "gold_doc_ids": ["SD04"], "expected_facts": ["1200 записей"]}
+{"id": "q09", "question": "Можно ли выпустить срочное исправление вне окна и какие условия?", "answerable": true, "gold_doc_ids": ["SD05"], "expected_facts": ["два независимых согласования", "успешный smoke-тест"]}
+{"id": "q10", "question": "Кто и при каком превышении ошибок принимает решение об откате?", "answerable": true, "gold_doc_ids": ["SD05"], "expected_facts": ["руководитель выпуска", "выше 2 процентов пять последовательных минут"]}
+{"id": "q11", "question": "Каковы лимиты бездействия и общей длительности удалённого сеанса?", "answerable": true, "gold_doc_ids": ["SD06"], "expected_facts": ["15 минут бездействия", "8 часов"]}
+{"id": "q12", "question": "В какой срок обращаться после утраты устройства второго фактора?", "answerable": true, "gold_doc_ids": ["SD06"], "expected_facts": ["в течение 24 часов", "служба поддержки"]}
+{"id": "q13", "question": "Сравните сроки исправления критического и высокого дефекта.", "answerable": true, "gold_doc_ids": ["SD07"], "expected_facts": ["3 календарных дня", "14 дней"]}
+{"id": "q14", "question": "Сколько хранят логи сборки и события безопасности?", "answerable": true, "gold_doc_ids": ["SD02", "SD03"], "expected_facts": ["45 дней", "365 дней"]}
+{"id": "q15", "question": "Какие нужны согласования для срочного выпуска критического исправления и каков срок исправления?", "answerable": true, "gold_doc_ids": ["SD05", "SD07"], "expected_facts": ["два независимых согласования", "3 календарных дня"]}
+{"id": "q16", "question": "Какой пароль у учебного администратора?", "answerable": false, "gold_doc_ids": [], "expected_facts": []}
+{"id": "q17", "question": "Сколько дней оплачиваемого отпуска у разработчика?", "answerable": false, "gold_doc_ids": [], "expected_facts": []}
+{"id": "q18", "question": "Какие конкретные антивирусы входят в утверждённый перечень?", "answerable": false, "gold_doc_ids": [], "expected_facts": []}
+{"id": "q19", "question": "Каков годовой бюджет обучения безопасности?", "answerable": false, "gold_doc_ids": [], "expected_facts": []}
+{"id": "q20", "question": "Как зовут генерального директора ЛабСофт?", "answerable": false, "gold_doc_ids": [], "expected_facts": []}

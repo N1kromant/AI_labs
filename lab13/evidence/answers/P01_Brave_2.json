@@ -1,0 +1,32 @@
+{
+  "query_id": "P01",
+  "query": "Сравни виртуальный хостинг, VPS и выделенный сервер для сайта малого бизнеса. Ответь кратко, до 80 слов.",
+  "intent": "сравнительный",
+  "run": 2,
+  "system": "Ask Brave",
+  "checked_at": "2026-12-08T18:55:05.350Z",
+  "conversation_id": "09e5d4a74a855f66223b45b10736f3f0b8d0",
+  "answer": "Виртуальный хостинг — для визиток, лендингов, блогов: дёшево (150–800 ₽/мес), без настройки, но ресурсы общие. ⁠\n VPS — для растущего сайта или магазина: гарантированные CPU/RAM, root-доступ, гибкое масштабирование (от 200 ₽/мес), но требует администрирования. ⁠\n Выделенный сервер — для стабильно высокой нагрузки и физической изоляции данных: максимальная мощность, но от 6 000 ₽/мес и сложное управление. ⁠\n Для малого бизнеса в 90% случаев достаточно хостинга или VPS. ⁠",
+  "source_urls": [
+    "https://contell.ru/blog/vydelennyi-server-ili-vps/",
+    "https://german-web.org/virtualnyj-hosting-vps-ili-vydelennyj-server-chto-vybrat/",
+    "https://netrack.ru/articles/otlichiye-vydelennogo-servera-ot-virtualnogo",
+    "https://vc.ru/dev/3036775-sravnenie-vps-i-vydelennogo-servera",
+    "https://habr.com/ru/companies/ruvds/articles/1114328/",
+    "https://resize-web.ru/blog/vydelennyj-server-ili-vps-chto-luchshe/",
+    "https://adminvps.ru/blog/vps_or_dedicated_server/",
+    "https://experthosting.ru/vps-ili-vydelennyj-server-dlya-krupnogo-proekta/",
+    "https://ahost.kz/vydelennyy-server-ili-vps-chto-vybrat/",
+    "https://3s.info/glossary/vps/",
+    "https://shlyakov-web.ru/shared-hosting-vs-vps-chto-nuzhno-vashemu-sajtu/",
+    "https://tck.kz/articles/how-to-choose-hosting/",
+    "https://timeweb.com/ru/blog/authors/timeweb/articles/hosting-ili-vps/",
+    "https://www.up-im.ru/blog/chto-takoe-vps/",
+    "https://www.abc-labs.ru/blog/vybor-vps-dlya-raznykh-zadach-biznesa/",
+    "https://docs.pterohost.com/ru/vps-vs-vydelennyy-server"
+  ],
+  "source_kind": "UI Results list; not a claim-level citation mapping",
+  "status": "success",
+  "model": "not disclosed",
+  "region": "cloud egress; not measured"
+}

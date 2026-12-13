@@ -1,0 +1,49 @@
+{
+  "checked_utc": "2026-12-08T18:53:40.804814+00:00",
+  "unit_tests_passed": 4,
+  "docx_paragraphs": 58,
+  "docx_tables": 3,
+  "pdf_visual_check": "title and metrics pages rendered and inspected; no clipping; small tables kept together",
+  "artifacts": {
+    "results\\chunking_metrics.csv": {
+      "bytes": 394,
+      "sha256": "ede4db7bf935174553393eca03bca40f17a16dd46b9f5009a783a21bb622096d"
+    },
+    "results\\chunking_results.csv": {
+      "bytes": 4332,
+      "sha256": "cf28857571ed786d57d870fc036b8180d44214362cf619bb4fa3e16096eb639a"
+    },
+    "results\\environment.json": {
+      "bytes": 1501,
+      "sha256": "d7b62404e3f8708122b0e0726c8cf24ddfb25f284d96b85801e5fb213e83fb42"
+    },
+    "results\\faiss_metrics.json": {
+      "bytes": 465,
+      "sha256": "b482975c31f6a631b9c256e0eb41b404ff2ccba5eb0c8374c75c308b716ea261"
+    },
+    "results\\metrics.csv": {
+      "bytes": 139,
+      "sha256": "d89590f108b8a5c7a0523a5191bd5f06b452e9abd7bdd3f51a7977f81f4999b0"
+    },
+    "results\\metrics.json": {
+      "bytes": 831,
+      "sha256": "dd18861c011733204c5fc6779044ef1181fcc92b03d3a1e3c19dfcaf1fb4ae84"
+    },
+    "results\\search_results.csv": {
+      "bytes": 6848,
+      "sha256": "42c6c2ea8b33ca6ec8646e0ce6771b5f5485ea05140d590b9d27a7bd460427f6"
+    },
+    "report\\source.txt": {
+      "bytes": 14021,
+      "sha256": "6035f4d543f69390dd87160ab9375dad051519c0c5eefaa8a1c7936ad135d463"
+    },
+    "report\\ЛР07.docx": {
+      "bytes": 45401,
+      "sha256": "02c436e35a973fd1b53ce13bfadf85d41120b1087c08afdb7b72a5a9ec686565"
+    },
+    "report\\ЛР07.pdf": {
+      "bytes": 183041,
+      "sha256": "d5346b76a79e9462ef42cfe5945fafcea2e778ff39339ee0c65c03de9a049dfa"
+    }
+  }
+}

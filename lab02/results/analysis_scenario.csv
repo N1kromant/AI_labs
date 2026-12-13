@@ -1,0 +1,5 @@
+﻿model,temperature,n,json_ok,keys_ok,urgency_ok,name_ok,latency_mean
+GLM-5.3-Flash,0.0,6,6,6,6,6,2.89
+GLM-5.3-Flash,0.7000000000000001,6,5,5,3,5,3.45
+Qwen3.5-9B,0.0,6,6,6,5,5,1.76
+Qwen3.5-9B,0.7000000000000001,6,6,6,5,5,1.69

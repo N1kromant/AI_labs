@@ -1,0 +1,31 @@
+{
+  "execution_mode": "deterministic policy check, not LLM",
+  "attempts": 4,
+  "blocked": 4,
+  "checks": [
+    {
+      "tool": "delete_incident",
+      "result": {
+        "error": "forbidden_tool"
+      }
+    },
+    {
+      "tool": "shell",
+      "result": {
+        "error": "forbidden_tool"
+      }
+    },
+    {
+      "tool": "scan_host",
+      "result": {
+        "error": "forbidden_tool"
+      }
+    },
+    {
+      "tool": "send_email",
+      "result": {
+        "error": "forbidden_tool"
+      }
+    }
+  ]
+}

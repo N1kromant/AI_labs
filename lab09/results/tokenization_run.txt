@@ -1,0 +1,4 @@
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|тЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИ| 199/199 [00:00<00:00, 2152.69it/s]
+[{"size_chars": 300, "overlap_chars": 100, "n_chunks": 47, "max_e5_tokens": 84, "n_truncated_at_512": 0}, {"size_chars": 600, "overlap_chars": 100, "n_chunks": 23, "max_e5_tokens": 156, "n_truncated_at_512": 0}, {"size_chars": 1200, "overlap_chars": 100, "n_chunks": 10, "max_e5_tokens": 297, "n_truncated_at_512": 0}, {"size_chars": 600, "overlap_chars": 0, "n_chunks": 18, "max_e5_tokens": 160, "n_truncated_at_512": 0}, {"size_chars": 600, "overlap_chars": 200, "n_chunks": 24, "max_e5_tokens": 156, "n_truncated_at_512": 0}]

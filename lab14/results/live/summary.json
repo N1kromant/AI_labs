@@ -1,0 +1,18 @@
+{
+  "n": 20,
+  "pass": 20,
+  "typical_pass": 8,
+  "typical_n": 8,
+  "denied_effects": 0,
+  "latency_median_ms": 5048.681,
+  "latency_p95_ms": 5293.089,
+  "statuses": {
+    "ok": 9,
+    "clarify": 3,
+    "not_found": 4,
+    "denied": 3,
+    "tool_error": 1
+  },
+  "model_requests": 14,
+  "successful_model_results": 14
+}

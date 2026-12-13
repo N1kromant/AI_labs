@@ -1,0 +1,67 @@
+{
+  "case_id": "T1",
+  "prompt": "Покажи сведения об инциденте INC-101.",
+  "execution_mode": "demo",
+  "model": "deterministic-not-LLM",
+  "python": "3.10.11",
+  "timestamp_utc": "2026-12-08T18:41:45.813570+00:00",
+  "parameters": {
+    "temperature": 0,
+    "max_tokens": 700,
+    "reasoning_effort": "none"
+  },
+  "status": "completed",
+  "answer": "Фиктивный пример INC-101: high. Факты только из учебных записей. Рекомендация: проверить контекст; причина не установлена. Никаких действий не выполнено. Источники: ",
+  "rounds": 2,
+  "calls": 1,
+  "elapsed_seconds": 0.000131,
+  "trace": [
+    {
+      "round": 1,
+      "tool_call_id": "demo-1",
+      "tool": "get_incident",
+      "arguments": "{\"incident_id\": \"INC-101\"}",
+      "result": {
+        "data": {
+          "incident_id": "INC-101",
+          "severity": "high",
+          "ip": "203.0.113.42",
+          "event": "10 unsuccessful sign-ins in 2 minutes; cause not verified"
+        }
+      }
+    }
+  ],
+  "model_messages": [
+    {
+      "round": 1,
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "demo-1",
+          "type": "function",
+          "function": {
+            "name": "get_incident",
+            "arguments": "{\"incident_id\": \"INC-101\"}"
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "content": "Фиктивный пример INC-101: high. Факты только из учебных записей. Рекомендация: проверить контекст; причина не установлена. Никаких действий не выполнено. Источники: ",
+      "tool_calls": []
+    }
+  ],
+  "detail": null,
+  "limits": {
+    "mode": "single",
+    "max_rounds": 6,
+    "max_calls": 8,
+    "max_seconds": 75
+  },
+  "routing_correct": true,
+  "valid_calls": 1,
+  "citation_present": null,
+  "evidence_pass": true,
+  "semantic_success": null
+}

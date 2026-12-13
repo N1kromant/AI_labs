@@ -1,0 +1,29 @@
+[
+  {
+    "system": "Ask Brave",
+    "checked_at": "2026-12-08T18:44:16.975Z",
+    "url": "https://search.brave.com/ask",
+    "status": "unavailable",
+    "last_completed": "I02",
+    "next_query": "I03",
+    "exact_text": [
+      "Verifying you are not a bot (rendered: Verifying you're not a bot)",
+      "Quick check before you continue searching.",
+      "Verify",
+      "Switch to traditional CAPTCHA"
+    ],
+    "action": "Stopped; Verify not clicked; no CAPTCHA attempted; initial verification, no explicit automation denial"
+  },
+  {
+    "system": "Perplexity",
+    "checked_at": "2026-12-08T18:45Z",
+    "query_id": "N01",
+    "url": "https://www.perplexity.ai/search/new/02170b28-394c-4fdd-ba1a-2870811b07bb",
+    "status": "unavailable",
+    "exact_text": [
+      "Зарегистрируйтесь и повторите свой запрос.",
+      "Sign in to continue using Perplexity"
+    ],
+    "action": "No sign-in attempted; no answer was returned"
+  }
+]

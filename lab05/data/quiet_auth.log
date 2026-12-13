@@ -1,0 +1,7 @@
+2026-10-21T09:01:12Z sshd[3101]: Accepted publickey for operator_a from 10.10.5.14 port 52011 ssh2
+2026-10-21T09:01:12Z sshd[3101]: pam_unix(sshd:session): session opened for user operator_a by (uid=0)
+2026-10-21T09:20:33Z sudo: operator_a : TTY=pts/0 ; PWD=/home/operator_a ; USER=root ; COMMAND=/usr/bin/apt list --upgradable
+2026-10-21T10:02:51Z sshd[3101]: pam_unix(sshd:session): session closed for user operator_a
+2026-10-21T11:30:05Z sshd[3355]: Failed password for operator_a from 10.10.5.14 port 52190 ssh2
+2026-10-21T11:30:11Z sshd[3355]: Accepted password for operator_a from 10.10.5.14 port 52190 ssh2
+2026-10-21T11:58:40Z sshd[3355]: pam_unix(sshd:session): session closed for user operator_a
